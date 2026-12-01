@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-01",
+  "generated_at": "2026-12-01",
   "source": "OpenAlex",
   "topics": {
     "electronic-structure": {
@@ -8,189 +8,189 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 13071
+          "works": 19035
         },
         {
           "year": 2012,
-          "works": 12707
+          "works": 19350
         },
         {
           "year": 2013,
-          "works": 12483
+          "works": 19910
         },
         {
           "year": 2014,
-          "works": 12409
+          "works": 22313
         },
         {
           "year": 2015,
-          "works": 11830
+          "works": 19134
         },
         {
           "year": 2016,
-          "works": 11546
+          "works": 22395
         },
         {
           "year": 2017,
-          "works": 11073
+          "works": 17750
         },
         {
           "year": 2018,
-          "works": 11525
+          "works": 18869
         },
         {
           "year": 2019,
-          "works": 11026
+          "works": 19129
         },
         {
           "year": 2020,
-          "works": 11258
+          "works": 22003
         },
         {
           "year": 2021,
-          "works": 10045
+          "works": 17820
         },
         {
           "year": 2022,
-          "works": 9146
+          "works": 16009
         },
         {
           "year": 2023,
-          "works": 9320
+          "works": 17061
         },
         {
           "year": 2024,
-          "works": 8388
+          "works": 16631
         },
         {
           "year": 2025,
-          "works": 10305
+          "works": 20199
         }
       ],
-      "works_total": 664959,
+      "works_total": 822358,
       "growth_5y": 0.92,
-      "citations_total": 8506097,
+      "citations_total": 11962357,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 1222
+          "works": 1677
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 644
+          "works": 985
         },
         {
-          "id": "I277688954",
-          "name": "Université Paris-Saclay",
-          "country": "FR",
-          "homepage": "https://www.universite-paris-saclay.fr/",
-          "works": 330
-        },
-        {
-          "id": "I4210165038",
-          "name": "University of Chinese Academy of Sciences",
-          "country": "CN",
-          "homepage": "https://www.ucas.ac.cn",
-          "works": 318
+          "id": "I1313323035",
+          "name": "Russian Academy of Sciences",
+          "country": "RU",
+          "works": 536
         },
         {
           "id": "I126520041",
           "name": "University of Science and Technology of China",
           "country": "CN",
           "homepage": "https://ustc.edu.cn",
-          "works": 311
+          "works": 507
         },
         {
-          "id": "I39804081",
-          "name": "Sorbonne Université",
-          "country": "FR",
-          "homepage": "https://www.sorbonne-universite.fr",
-          "works": 273
-        },
-        {
-          "id": "I1313323035",
-          "name": "Russian Academy of Sciences",
-          "country": "RU",
-          "works": 258
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
+          "country": "CN",
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 465
         },
         {
           "id": "I74801974",
           "name": "The University of Tokyo",
           "country": "JP",
           "homepage": "https://www.u-tokyo.ac.jp",
-          "works": 232
+          "works": 395
         },
         {
-          "id": "I47508984",
-          "name": "Imperial College London",
-          "country": "GB",
-          "homepage": "https://www.imperial.ac.uk",
-          "works": 224
+          "id": "I28022161",
+          "name": "King Saud University",
+          "country": "SA",
+          "homepage": "https://ksu.edu.sa",
+          "works": 363
         },
         {
-          "id": "I148283060",
-          "name": "Lawrence Berkeley National Laboratory",
+          "id": "I39804081",
+          "name": "Sorbonne Université",
+          "country": "FR",
+          "homepage": "https://www.sorbonne-universite.fr",
+          "works": 343
+        },
+        {
+          "id": "I95457486",
+          "name": "University of California, Berkeley",
           "country": "US",
-          "homepage": "https://www.lbl.gov/",
-          "works": 223
+          "homepage": "https://www.berkeley.edu",
+          "works": 340
+        },
+        {
+          "id": "I20231570",
+          "name": "Peking University",
+          "country": "CN",
+          "homepage": "https://www.pku.edu.cn",
+          "works": 327
         }
       ],
       "top_venues": [
         {
           "id": "S77047749",
           "name": "The Journal of Chemical Physics",
-          "works": 1556
-        },
-        {
-          "id": "S146709414",
-          "name": "The Journal of Physical Chemistry A",
-          "works": 1049
-        },
-        {
-          "id": "S181332294",
-          "name": "Physical Chemistry Chemical Physics",
-          "works": 844
+          "works": 2910
         },
         {
           "id": "S189701308",
           "name": "Journal of Chemical Theory and Computation",
-          "works": 721
+          "works": 2217
         },
         {
-          "id": "S164566984",
-          "name": "Physical Review A",
-          "works": 419
+          "id": "S181332294",
+          "name": "Physical Chemistry Chemical Physics",
+          "works": 1747
+        },
+        {
+          "id": "S146709414",
+          "name": "The Journal of Physical Chemistry A",
+          "works": 1740
         },
         {
           "id": "S123480357",
           "name": "The Journal of Physical Chemistry Letters",
-          "works": 417
+          "works": 726
         },
         {
-          "id": "S4210237713",
-          "name": "Physical review. B./Physical review. B",
-          "works": 350
-        },
-        {
-          "id": "S4210168441",
-          "name": "Physical Review C",
-          "works": 203
+          "id": "S185621672",
+          "name": "The Journal of Physical Chemistry B",
+          "works": 644
         },
         {
           "id": "S21117631",
           "name": "Journal of Computational Chemistry",
-          "works": 199
+          "works": 612
         },
         {
-          "id": "S95739953",
-          "name": "The Journal of Physical Chemistry C",
-          "works": 197
+          "id": "S137947318",
+          "name": "Computational and Theoretical Chemistry",
+          "works": 558
+        },
+        {
+          "id": "S167262187",
+          "name": "Journal of Chemical Information and Modeling",
+          "works": 557
+        },
+        {
+          "id": "S4210237713",
+          "name": "Physical review. B./Physical review. B",
+          "works": 513
         }
       ],
       "top_papers": [
@@ -198,45 +198,45 @@
           "title": "A comprehensive electron wavefunction analysis toolbox for chemists, Multiwfn",
           "year": 2024,
           "doi": "https://doi.org/10.1063/5.0216272",
-          "citations": 5070
+          "citations": 6058
         },
         {
-          "title": "Magnetic Properties of Organic Materials",
+          "title": "AmberTools",
           "year": 2023,
-          "doi": "https://doi.org/10.1201/9780203748503",
-          "citations": 602
+          "doi": "https://doi.org/10.1021/acs.jcim.3c01153",
+          "citations": 2607
         },
         {
-          "title": "Simple, Efficient, and Universal Energy Decomposition Analysis Method Based on Dispersion-Corrected Density Functional Theory",
+          "title": "Scaling deep learning for materials discovery",
           "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jpca.3c04374",
-          "citations": 531
+          "doi": "https://doi.org/10.1038/s41586-023-06735-9",
+          "citations": 2508
         },
         {
-          "title": "Electron Spin Echo Envelope Modulation (ESEEM) Spectroscopy",
-          "year": 2024,
-          "doi": "https://doi.org/10.1201/9781003574170",
-          "citations": 406
-        },
-        {
-          "title": "Lectures on Quantum Mechanics",
+          "title": "Implementation strategies in phonopy and phono3py",
           "year": 2023,
-          "doi": "https://doi.org/10.1007/978-3-031-17635-7",
-          "citations": 393
+          "doi": "https://doi.org/10.1088/1361-648x/acd831",
+          "citations": 2061
+        },
+        {
+          "title": "Software Update: The ORCA Program System—Version 6.0",
+          "year": 2025,
+          "doi": "https://doi.org/10.1002/wcms.70019",
+          "citations": 1961
         }
       ],
       "subtopics": [
         {
           "id": "T10002",
           "name": "Advanced Chemical Physics Studies",
-          "works": 199257,
-          "citations": 7800562
+          "works": 339442,
+          "citations": 9830903
         },
         {
           "id": "T12044",
           "name": "Advanced Physical and Chemical Molecular Interactions",
-          "works": 61927,
-          "citations": 705535
+          "works": 67354,
+          "citations": 2131454
         }
       ]
     },
@@ -245,189 +245,189 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 10490
+          "works": 14815
         },
         {
           "year": 2012,
-          "works": 10119
+          "works": 15143
         },
         {
           "year": 2013,
-          "works": 9621
+          "works": 15642
         },
         {
           "year": 2014,
-          "works": 9774
+          "works": 18003
         },
         {
           "year": 2015,
-          "works": 9134
+          "works": 14865
         },
         {
           "year": 2016,
-          "works": 8807
+          "works": 17959
         },
         {
           "year": 2017,
-          "works": 8463
+          "works": 13902
         },
         {
           "year": 2018,
-          "works": 8846
+          "works": 14369
         },
         {
           "year": 2019,
-          "works": 8292
+          "works": 15387
         },
         {
           "year": 2020,
-          "works": 8805
+          "works": 18200
         },
         {
           "year": 2021,
-          "works": 8050
+          "works": 14494
         },
         {
           "year": 2022,
-          "works": 7495
+          "works": 13153
         },
         {
           "year": 2023,
-          "works": 7397
+          "works": 13878
         },
         {
           "year": 2024,
-          "works": 6499
+          "works": 13710
         },
         {
           "year": 2025,
-          "works": 6181
+          "works": 16915
         }
       ],
-      "works_total": 538230,
-      "growth_5y": 0.7,
-      "citations_total": 7800562,
+      "works_total": 607587,
+      "growth_5y": 0.93,
+      "citations_total": 9830903,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 1005
+          "works": 1375
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 602
-        },
-        {
-          "id": "I4210165038",
-          "name": "University of Chinese Academy of Sciences",
-          "country": "CN",
-          "homepage": "https://www.ucas.ac.cn",
-          "works": 303
+          "works": 880
         },
         {
           "id": "I126520041",
           "name": "University of Science and Technology of China",
           "country": "CN",
           "homepage": "https://ustc.edu.cn",
-          "works": 295
+          "works": 464
         },
         {
-          "id": "I277688954",
-          "name": "Université Paris-Saclay",
-          "country": "FR",
-          "homepage": "https://www.universite-paris-saclay.fr/",
-          "works": 286
-        },
-        {
-          "id": "I39804081",
-          "name": "Sorbonne Université",
-          "country": "FR",
-          "homepage": "https://www.sorbonne-universite.fr",
-          "works": 234
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
+          "country": "CN",
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 417
         },
         {
           "id": "I1313323035",
           "name": "Russian Academy of Sciences",
           "country": "RU",
-          "works": 226
+          "works": 404
+        },
+        {
+          "id": "I28022161",
+          "name": "King Saud University",
+          "country": "SA",
+          "homepage": "https://ksu.edu.sa",
+          "works": 358
         },
         {
           "id": "I148283060",
           "name": "Lawrence Berkeley National Laboratory",
           "country": "US",
           "homepage": "https://www.lbl.gov/",
-          "works": 214
+          "works": 292
+        },
+        {
+          "id": "I74801974",
+          "name": "The University of Tokyo",
+          "country": "JP",
+          "homepage": "https://www.u-tokyo.ac.jp",
+          "works": 287
         },
         {
           "id": "I20231570",
           "name": "Peking University",
           "country": "CN",
           "homepage": "https://www.pku.edu.cn",
-          "works": 191
+          "works": 286
         },
         {
           "id": "I95457486",
           "name": "University of California, Berkeley",
           "country": "US",
           "homepage": "https://www.berkeley.edu",
-          "works": 190
+          "works": 284
         }
       ],
       "top_venues": [
         {
           "id": "S77047749",
           "name": "The Journal of Chemical Physics",
-          "works": 1529
-        },
-        {
-          "id": "S146709414",
-          "name": "The Journal of Physical Chemistry A",
-          "works": 1044
-        },
-        {
-          "id": "S181332294",
-          "name": "Physical Chemistry Chemical Physics",
-          "works": 801
+          "works": 2135
         },
         {
           "id": "S189701308",
           "name": "Journal of Chemical Theory and Computation",
-          "works": 706
+          "works": 1869
+        },
+        {
+          "id": "S146709414",
+          "name": "The Journal of Physical Chemistry A",
+          "works": 1667
+        },
+        {
+          "id": "S181332294",
+          "name": "Physical Chemistry Chemical Physics",
+          "works": 1583
         },
         {
           "id": "S123480357",
           "name": "The Journal of Physical Chemistry Letters",
-          "works": 412
-        },
-        {
-          "id": "S164566984",
-          "name": "Physical Review A",
-          "works": 407
-        },
-        {
-          "id": "S4210237713",
-          "name": "Physical review. B./Physical review. B",
-          "works": 288
-        },
-        {
-          "id": "S4210168441",
-          "name": "Physical Review C",
-          "works": 203
+          "works": 659
         },
         {
           "id": "S21117631",
           "name": "Journal of Computational Chemistry",
-          "works": 194
+          "works": 580
         },
         {
-          "id": "S95739953",
-          "name": "The Journal of Physical Chemistry C",
-          "works": 192
+          "id": "S137947318",
+          "name": "Computational and Theoretical Chemistry",
+          "works": 545
+        },
+        {
+          "id": "S4210237713",
+          "name": "Physical review. B./Physical review. B",
+          "works": 503
+        },
+        {
+          "id": "S108911230",
+          "name": "Molecules",
+          "works": 430
+        },
+        {
+          "id": "S164566984",
+          "name": "Physical Review A",
+          "works": 425
         }
       ],
       "top_papers": [
@@ -435,39 +435,39 @@
           "title": "A comprehensive electron wavefunction analysis toolbox for chemists, Multiwfn",
           "year": 2024,
           "doi": "https://doi.org/10.1063/5.0216272",
-          "citations": 5070
+          "citations": 6058
         },
         {
-          "title": "Simple, Efficient, and Universal Energy Decomposition Analysis Method Based on Dispersion-Corrected Density Functional Theory",
+          "title": "AmberTools",
           "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jpca.3c04374",
-          "citations": 531
+          "doi": "https://doi.org/10.1021/acs.jcim.3c01153",
+          "citations": 2607
         },
         {
-          "title": "The OpenMolcas Web : A Community-Driven Approach to Advancing Computational Chemistry",
+          "title": "Scaling deep learning for materials discovery",
           "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jctc.3c00182",
-          "citations": 385
+          "doi": "https://doi.org/10.1038/s41586-023-06735-9",
+          "citations": 2508
         },
         {
-          "title": "TURBOMOLE: Today and Tomorrow",
+          "title": "Implementation strategies in phonopy and phono3py",
           "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jctc.3c00347",
-          "citations": 297
+          "doi": "https://doi.org/10.1088/1361-648x/acd831",
+          "citations": 2061
         },
         {
-          "title": "GPAW: An open Python package for electronic structure calculations",
-          "year": 2024,
-          "doi": "https://doi.org/10.1063/5.0182685",
-          "citations": 282
+          "title": "Software Update: The ORCA Program System—Version 6.0",
+          "year": 2025,
+          "doi": "https://doi.org/10.1002/wcms.70019",
+          "citations": 1961
         }
       ],
       "subtopics": [
         {
           "id": "T10002",
           "name": "Advanced Chemical Physics Studies",
-          "works": 199257,
-          "citations": 7800562
+          "works": 339442,
+          "citations": 9830903
         }
       ]
     },
@@ -476,235 +476,234 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 11903
+          "works": 13082
         },
         {
           "year": 2012,
-          "works": 11699
+          "works": 13120
         },
         {
           "year": 2013,
-          "works": 11858
+          "works": 14306
         },
         {
           "year": 2014,
-          "works": 11750
+          "works": 14141
         },
         {
           "year": 2015,
-          "works": 11218
+          "works": 13483
         },
         {
           "year": 2016,
-          "works": 11267
+          "works": 14638
         },
         {
           "year": 2017,
-          "works": 10809
+          "works": 13030
         },
         {
           "year": 2018,
-          "works": 10722
+          "works": 13095
         },
         {
           "year": 2019,
-          "works": 10844
+          "works": 13110
         },
         {
           "year": 2020,
-          "works": 11263
+          "works": 12674
         },
         {
           "year": 2021,
-          "works": 10823
+          "works": 11549
         },
         {
           "year": 2022,
-          "works": 10119
+          "works": 10948
         },
         {
           "year": 2023,
-          "works": 10532
+          "works": 10901
         },
         {
           "year": 2024,
-          "works": 8860
+          "works": 11434
         },
         {
           "year": 2025,
-          "works": 9829
+          "works": 13301
         }
       ],
-      "works_total": 578322,
-      "growth_5y": 0.87,
-      "citations_total": 5610132,
+      "works_total": 604798,
+      "growth_5y": 1.05,
+      "citations_total": 4585112,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 1150
+          "works": 1197
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 572
+          "works": 864
         },
         {
           "id": "I1313323035",
           "name": "Russian Academy of Sciences",
           "country": "RU",
-          "works": 410
-        },
-        {
-          "id": "I39804081",
-          "name": "Sorbonne Université",
-          "country": "FR",
-          "homepage": "https://www.sorbonne-universite.fr",
-          "works": 308
-        },
-        {
-          "id": "I277688954",
-          "name": "Université Paris-Saclay",
-          "country": "FR",
-          "homepage": "https://www.universite-paris-saclay.fr/",
-          "works": 296
-        },
-        {
-          "id": "I148283060",
-          "name": "Lawrence Berkeley National Laboratory",
-          "country": "US",
-          "homepage": "https://www.lbl.gov/",
-          "works": 282
+          "works": 577
         },
         {
           "id": "I4210165038",
           "name": "University of Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.ucas.ac.cn",
-          "works": 279
+          "works": 411
         },
         {
-          "id": "I126520041",
-          "name": "University of Science and Technology of China",
+          "id": "I277688954",
+          "name": "Université Paris-Saclay",
+          "country": "FR",
+          "homepage": "https://www.universite-paris-saclay.fr/",
+          "works": 313
+        },
+        {
+          "id": "I194450716",
+          "name": "Jilin University",
           "country": "CN",
-          "homepage": "https://ustc.edu.cn",
-          "works": 258
+          "homepage": "https://www.jlu.edu.cn/",
+          "works": 308
         },
         {
-          "id": "I95457486",
-          "name": "University of California, Berkeley",
-          "country": "US",
-          "homepage": "https://www.berkeley.edu",
-          "works": 252
+          "id": "I19880235",
+          "name": "Lomonosov Moscow State University",
+          "country": "RU",
+          "homepage": "https://msu.ru/en/",
+          "works": 291
+        },
+        {
+          "id": "I28022161",
+          "name": "King Saud University",
+          "country": "SA",
+          "homepage": "https://ksu.edu.sa",
+          "works": 262
+        },
+        {
+          "id": "I22299242",
+          "name": "Kyoto University",
+          "country": "JP",
+          "works": 254
         },
         {
           "id": "I74801974",
           "name": "The University of Tokyo",
           "country": "JP",
           "homepage": "https://www.u-tokyo.ac.jp",
-          "works": 226
+          "works": 230
         }
       ],
       "top_venues": [
         {
           "id": "S77047749",
           "name": "The Journal of Chemical Physics",
-          "works": 1811
+          "works": 1484
         },
         {
           "id": "S181332294",
           "name": "Physical Chemistry Chemical Physics",
-          "works": 765
-        },
-        {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 715
-        },
-        {
-          "id": "S146709414",
-          "name": "The Journal of Physical Chemistry A",
-          "works": 682
+          "works": 1170
         },
         {
           "id": "S123480357",
           "name": "The Journal of Physical Chemistry Letters",
-          "works": 639
+          "works": 988
+        },
+        {
+          "id": "S146709414",
+          "name": "The Journal of Physical Chemistry A",
+          "works": 967
         },
         {
           "id": "S185621672",
           "name": "The Journal of Physical Chemistry B",
-          "works": 594
-        },
-        {
-          "id": "S164566984",
-          "name": "Physical Review A",
-          "works": 433
-        },
-        {
-          "id": "S189140625",
-          "name": "Journal of Molecular Liquids",
-          "works": 424
+          "works": 746
         },
         {
           "id": "S111155417",
           "name": "Journal of the American Chemical Society",
-          "works": 287
+          "works": 595
         },
         {
-          "id": "S108911230",
-          "name": "Molecules",
-          "works": 243
+          "id": "S189701308",
+          "name": "Journal of Chemical Theory and Computation",
+          "works": 542
+        },
+        {
+          "id": "S189140625",
+          "name": "Journal of Molecular Liquids",
+          "works": 510
+        },
+        {
+          "id": "S96873385",
+          "name": "Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy",
+          "works": 502
+        },
+        {
+          "id": "S203479135",
+          "name": "Journal of Molecular Structure",
+          "works": 427
         }
       ],
       "top_papers": [
         {
-          "title": "A comprehensive electron wavefunction analysis toolbox for chemists, Multiwfn",
+          "title": "Energy transfer photocatalysis: exciting modes of reactivity",
           "year": 2024,
-          "doi": "https://doi.org/10.1063/5.0216272",
-          "citations": 5070
+          "doi": "https://doi.org/10.1039/d3cs00190c",
+          "citations": 598
         },
         {
-          "title": "Charge and Energy Transfer Dynamics in Molecular Systems",
+          "title": "Verifying the Charge‐Transfer Mechanism in S‐Scheme Heterojunctions Using Femtosecond Transient Absorption Spectroscopy",
           "year": 2023,
-          "doi": "https://doi.org/10.1002/9783527696277",
-          "citations": 965
+          "doi": "https://doi.org/10.1002/anie.202218688",
+          "citations": 507
         },
         {
-          "title": "Simple, Efficient, and Universal Energy Decomposition Analysis Method Based on Dispersion-Corrected Density Functional Theory",
+          "title": "Photoinduced electron transfer (PeT) based fluorescent probes for cellular imaging and disease therapy",
           "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jpca.3c04374",
-          "citations": 531
+          "doi": "https://doi.org/10.1039/d1cs01097b",
+          "citations": 481
         },
         {
-          "title": "The OpenMolcas Web : A Community-Driven Approach to Advancing Computational Chemistry",
+          "title": "The OpenMolcas Web: A Community-Driven Approach to Advancing Computational Chemistry",
           "year": 2023,
           "doi": "https://doi.org/10.1021/acs.jctc.3c00182",
-          "citations": 385
+          "citations": 462
         },
         {
-          "title": "Electronic Spectra of Polyatomic Molecules",
+          "title": "Aggregation behaviour of pyrene-based luminescent materials, from molecular design and optical properties to application",
           "year": 2023,
-          "doi": "https://doi.org/10.1007/978-981-99-0791-5_7",
-          "citations": 364
+          "doi": "https://doi.org/10.1039/d3cs00251a",
+          "citations": 420
         }
       ],
       "subtopics": [
         {
-          "id": "T11177",
-          "name": "Spectroscopy and Quantum Chemical Studies",
-          "works": 132108,
-          "citations": 3787980
-        },
-        {
           "id": "T11129",
           "name": "Photochemistry and Electron Transfer Studies",
-          "works": 83518,
-          "citations": 1822152
+          "works": 109194,
+          "citations": 2522148
+        },
+        {
+          "id": "T11177",
+          "name": "Spectroscopy and Quantum Chemical Studies",
+          "works": 82184,
+          "citations": 2062964
         }
       ]
     },
@@ -713,234 +712,234 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 5524
+          "works": 9012
         },
         {
           "year": 2012,
-          "works": 5757
+          "works": 9083
         },
         {
           "year": 2013,
-          "works": 5557
+          "works": 9946
         },
         {
           "year": 2014,
-          "works": 5492
+          "works": 10009
         },
         {
           "year": 2015,
-          "works": 5019
+          "works": 9548
         },
         {
           "year": 2016,
-          "works": 4988
+          "works": 10813
         },
         {
           "year": 2017,
-          "works": 4713
+          "works": 9257
         },
         {
           "year": 2018,
-          "works": 4407
+          "works": 9075
         },
         {
           "year": 2019,
-          "works": 4395
+          "works": 9257
         },
         {
           "year": 2020,
-          "works": 4656
+          "works": 9298
         },
         {
           "year": 2021,
-          "works": 4310
+          "works": 8674
         },
         {
           "year": 2022,
-          "works": 4025
+          "works": 8239
         },
         {
           "year": 2023,
-          "works": 4072
+          "works": 8473
         },
         {
           "year": 2024,
-          "works": 3945
+          "works": 9211
         },
         {
           "year": 2025,
-          "works": 4416
+          "works": 10811
         }
       ],
-      "works_total": 335842,
-      "growth_5y": 0.95,
-      "citations_total": 2110140,
+      "works_total": 490797,
+      "growth_5y": 1.16,
+      "citations_total": 3181891,
       "top_institutions": [
-        {
-          "id": "I1313323035",
-          "name": "Russian Academy of Sciences",
-          "country": "RU",
-          "works": 335
-        },
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 331
+          "works": 812
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 168
+          "works": 660
         },
         {
-          "id": "I194450716",
-          "name": "Jilin University",
+          "id": "I1313323035",
+          "name": "Russian Academy of Sciences",
+          "country": "RU",
+          "works": 451
+        },
+        {
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
           "country": "CN",
-          "homepage": "https://www.jlu.edu.cn/",
-          "works": 106
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 332
         },
         {
           "id": "I19880235",
           "name": "Lomonosov Moscow State University",
           "country": "RU",
           "homepage": "https://msu.ru/en/",
-          "works": 102
+          "works": 236
         },
         {
-          "id": "I45084792",
-          "name": "University of Florence",
-          "country": "IT",
-          "homepage": "https://www.unifi.it",
-          "works": 81
-        },
-        {
-          "id": "I277688954",
-          "name": "Université Paris-Saclay",
-          "country": "FR",
-          "homepage": "https://www.universite-paris-saclay.fr/",
-          "works": 79
+          "id": "I194450716",
+          "name": "Jilin University",
+          "country": "CN",
+          "homepage": "https://www.jlu.edu.cn/",
+          "works": 226
         },
         {
           "id": "I74801974",
           "name": "The University of Tokyo",
           "country": "JP",
           "homepage": "https://www.u-tokyo.ac.jp",
-          "works": 78
+          "works": 214
+        },
+        {
+          "id": "I28022161",
+          "name": "King Saud University",
+          "country": "SA",
+          "homepage": "https://ksu.edu.sa",
+          "works": 209
+        },
+        {
+          "id": "I25254941",
+          "name": "Beijing Normal University",
+          "country": "CN",
+          "homepage": "https://www.bnu.edu.cn",
+          "works": 198
         },
         {
           "id": "I22299242",
           "name": "Kyoto University",
           "country": "JP",
-          "works": 75
-        },
-        {
-          "id": "I4210088206",
-          "name": "N.D. Zelinsky Institute of Organic Chemistry",
-          "country": "RU",
-          "homepage": "https://zioc.ru/",
-          "works": 75
+          "works": 187
         }
       ],
       "top_venues": [
         {
-          "id": "S77047749",
-          "name": "The Journal of Chemical Physics",
-          "works": 379
-        },
-        {
           "id": "S181332294",
           "name": "Physical Chemistry Chemical Physics",
-          "works": 378
-        },
-        {
-          "id": "S146709414",
-          "name": "The Journal of Physical Chemistry A",
-          "works": 354
-        },
-        {
-          "id": "S189140625",
-          "name": "Journal of Molecular Liquids",
-          "works": 212
-        },
-        {
-          "id": "S123480357",
-          "name": "The Journal of Physical Chemistry Letters",
-          "works": 198
-        },
-        {
-          "id": "S108911230",
-          "name": "Molecules",
-          "works": 181
+          "works": 777
         },
         {
           "id": "S111155417",
           "name": "Journal of the American Chemical Society",
-          "works": 158
+          "works": 602
         },
         {
-          "id": "S203479135",
-          "name": "Journal of Molecular Structure",
-          "works": 157
+          "id": "S77047749",
+          "name": "The Journal of Chemical Physics",
+          "works": 597
         },
         {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 152
+          "id": "S123480357",
+          "name": "The Journal of Physical Chemistry Letters",
+          "works": 594
+        },
+        {
+          "id": "S146709414",
+          "name": "The Journal of Physical Chemistry A",
+          "works": 585
         },
         {
           "id": "S68911691",
           "name": "Chemistry - A European Journal",
-          "works": 147
+          "works": 532
+        },
+        {
+          "id": "S4210200754",
+          "name": "Angewandte Chemie",
+          "works": 530
+        },
+        {
+          "id": "S67393510",
+          "name": "Angewandte Chemie International Edition",
+          "works": 530
+        },
+        {
+          "id": "S137084839",
+          "name": "Dyes and Pigments",
+          "works": 424
+        },
+        {
+          "id": "S184645833",
+          "name": "Chemical Science",
+          "works": 395
         }
       ],
       "top_papers": [
         {
-          "title": "A comprehensive electron wavefunction analysis toolbox for chemists, Multiwfn",
+          "title": "Energy transfer photocatalysis: exciting modes of reactivity",
           "year": 2024,
-          "doi": "https://doi.org/10.1063/5.0216272",
-          "citations": 5070
+          "doi": "https://doi.org/10.1039/d3cs00190c",
+          "citations": 598
         },
         {
-          "title": "Charge and Energy Transfer Dynamics in Molecular Systems",
+          "title": "Verifying the Charge‐Transfer Mechanism in S‐Scheme Heterojunctions Using Femtosecond Transient Absorption Spectroscopy",
           "year": 2023,
-          "doi": "https://doi.org/10.1002/9783527696277",
-          "citations": 965
+          "doi": "https://doi.org/10.1002/anie.202218688",
+          "citations": 507
         },
         {
-          "title": "Electronic Spectra of Polyatomic Molecules",
+          "title": "Photoinduced electron transfer (PeT) based fluorescent probes for cellular imaging and disease therapy",
           "year": 2023,
-          "doi": "https://doi.org/10.1007/978-981-99-0791-5_7",
-          "citations": 364
+          "doi": "https://doi.org/10.1039/d1cs01097b",
+          "citations": 481
         },
         {
-          "title": "A new era of LMCT: leveraging ligand-to-metal charge transfer excited states for photochemical reactions",
-          "year": 2024,
-          "doi": "https://doi.org/10.1039/d3sc05268k",
-          "citations": 270
-        },
-        {
-          "title": "EDA photochemistry: Mechanistic investigations and future opportunities",
+          "title": "Aggregation behaviour of pyrene-based luminescent materials, from molecular design and optical properties to application",
           "year": 2023,
-          "doi": "https://doi.org/10.1016/j.chempr.2023.06.013",
-          "citations": 254
+          "doi": "https://doi.org/10.1039/d3cs00251a",
+          "citations": 420
+        },
+        {
+          "title": "Photobiocatalytic Strategies for Organic Synthesis",
+          "year": 2023,
+          "doi": "https://doi.org/10.1021/acs.chemrev.2c00767",
+          "citations": 378
         }
       ],
       "subtopics": [
         {
           "id": "T11129",
           "name": "Photochemistry and Electron Transfer Studies",
-          "works": 83518,
-          "citations": 1822152
+          "works": 109194,
+          "citations": 2522148
         },
         {
           "id": "T13253",
-          "name": "Chemical Reactions and Mechanisms",
-          "works": 42552,
-          "citations": 287988
+          "name": "Photolysis and Reactive Intermediates",
+          "works": 48386,
+          "citations": 659743
         }
       ]
     },
@@ -949,235 +948,235 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 13353
+          "works": 9119
         },
         {
           "year": 2012,
-          "works": 13033
+          "works": 9102
         },
         {
           "year": 2013,
-          "works": 13295
+          "works": 9353
         },
         {
           "year": 2014,
-          "works": 13257
+          "works": 9292
         },
         {
           "year": 2015,
-          "works": 12911
+          "works": 8767
         },
         {
           "year": 2016,
-          "works": 12822
+          "works": 9135
         },
         {
           "year": 2017,
-          "works": 12216
+          "works": 8250
         },
         {
           "year": 2018,
-          "works": 12365
+          "works": 8412
         },
         {
           "year": 2019,
-          "works": 12437
+          "works": 8308
         },
         {
           "year": 2020,
-          "works": 12730
+          "works": 7827
         },
         {
           "year": 2021,
-          "works": 12171
+          "works": 6835
         },
         {
           "year": 2022,
-          "works": 11461
+          "works": 6401
         },
         {
           "year": 2023,
-          "works": 12204
+          "works": 6227
         },
         {
           "year": 2024,
-          "works": 10803
+          "works": 6352
         },
         {
           "year": 2025,
-          "works": 11586
+          "works": 7447
         }
       ],
-      "works_total": 625045,
-      "growth_5y": 0.91,
-      "citations_total": 5055117,
+      "works_total": 424073,
+      "growth_5y": 0.95,
+      "citations_total": 2678501,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 1407
+          "works": 842
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 870
+          "works": 504
+        },
+        {
+          "id": "I1313323035",
+          "name": "Russian Academy of Sciences",
+          "country": "RU",
+          "works": 310
         },
         {
           "id": "I4210165038",
           "name": "University of Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.ucas.ac.cn",
-          "works": 495
+          "works": 260
         },
         {
           "id": "I277688954",
           "name": "Université Paris-Saclay",
           "country": "FR",
           "homepage": "https://www.universite-paris-saclay.fr/",
-          "works": 412
+          "works": 257
         },
         {
           "id": "I39804081",
           "name": "Sorbonne Université",
           "country": "FR",
           "homepage": "https://www.sorbonne-universite.fr",
-          "works": 404
-        },
-        {
-          "id": "I126520041",
-          "name": "University of Science and Technology of China",
-          "country": "CN",
-          "homepage": "https://ustc.edu.cn",
-          "works": 380
-        },
-        {
-          "id": "I74801974",
-          "name": "The University of Tokyo",
-          "country": "JP",
-          "homepage": "https://www.u-tokyo.ac.jp",
-          "works": 374
-        },
-        {
-          "id": "I1313323035",
-          "name": "Russian Academy of Sciences",
-          "country": "RU",
-          "works": 361
+          "works": 214
         },
         {
           "id": "I148283060",
           "name": "Lawrence Berkeley National Laboratory",
           "country": "US",
           "homepage": "https://www.lbl.gov/",
-          "works": 325
+          "works": 191
         },
         {
-          "id": "I20231570",
-          "name": "Peking University",
+          "id": "I19880235",
+          "name": "Lomonosov Moscow State University",
+          "country": "RU",
+          "homepage": "https://msu.ru/en/",
+          "works": 177
+        },
+        {
+          "id": "I95457486",
+          "name": "University of California, Berkeley",
+          "country": "US",
+          "homepage": "https://www.berkeley.edu",
+          "works": 169
+        },
+        {
+          "id": "I126520041",
+          "name": "University of Science and Technology of China",
           "country": "CN",
-          "homepage": "https://www.pku.edu.cn",
-          "works": 315
+          "homepage": "https://ustc.edu.cn",
+          "works": 166
         }
       ],
       "top_venues": [
         {
           "id": "S77047749",
           "name": "The Journal of Chemical Physics",
-          "works": 1892
-        },
-        {
-          "id": "S164566984",
-          "name": "Physical Review A",
-          "works": 962
-        },
-        {
-          "id": "S4210237713",
-          "name": "Physical review. B./Physical review. B",
-          "works": 776
-        },
-        {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 742
+          "works": 1435
         },
         {
           "id": "S181332294",
           "name": "Physical Chemistry Chemical Physics",
-          "works": 619
-        },
-        {
-          "id": "S123480357",
-          "name": "The Journal of Physical Chemistry Letters",
-          "works": 608
+          "works": 846
         },
         {
           "id": "S146709414",
           "name": "The Journal of Physical Chemistry A",
-          "works": 556
+          "works": 782
+        },
+        {
+          "id": "S123480357",
+          "name": "The Journal of Physical Chemistry Letters",
+          "works": 764
         },
         {
           "id": "S185621672",
           "name": "The Journal of Physical Chemistry B",
-          "works": 545
+          "works": 585
         },
         {
-          "id": "S24807848",
-          "name": "Physical Review Letters",
-          "works": 544
+          "id": "S189701308",
+          "name": "Journal of Chemical Theory and Computation",
+          "works": 524
         },
         {
-          "id": "S4210240247",
-          "name": "Physical Review Research",
-          "works": 383
+          "id": "S164566984",
+          "name": "Physical Review A",
+          "works": 393
+        },
+        {
+          "id": "S189140625",
+          "name": "Journal of Molecular Liquids",
+          "works": 360
+        },
+        {
+          "id": "S111155417",
+          "name": "Journal of the American Chemical Society",
+          "works": 271
+        },
+        {
+          "id": "S96873385",
+          "name": "Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy",
+          "works": 209
         }
       ],
       "top_papers": [
         {
-          "title": "Quantum physics in one dimension",
-          "year": 2023,
-          "doi": "https://doi.org/10.1016/b978-0-323-90800-9.00233-x",
-          "citations": 1691
-        },
-        {
-          "title": "Charge and Energy Transfer Dynamics in Molecular Systems",
-          "year": 2023,
-          "doi": "https://doi.org/10.1002/9783527696277",
-          "citations": 965
-        },
-        {
-          "title": "TIMSS 2023 International Results in Mathematics and Science",
-          "year": 2024,
-          "doi": "https://doi.org/10.6017/lse.tpisc.timss.rs6460",
-          "citations": 564
-        },
-        {
-          "title": "Simple, Efficient, and Universal Energy Decomposition Analysis Method Based on Dispersion-Corrected Density Functional Theory",
-          "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jpca.3c04374",
-          "citations": 531
-        },
-        {
-          "title": "The OpenMolcas Web : A Community-Driven Approach to Advancing Computational Chemistry",
+          "title": "The OpenMolcas Web: A Community-Driven Approach to Advancing Computational Chemistry",
           "year": 2023,
           "doi": "https://doi.org/10.1021/acs.jctc.3c00182",
-          "citations": 385
+          "citations": 462
+        },
+        {
+          "title": "Applications of Fourier Transform-Infrared spectroscopy in microbial cell biology and environmental microbiology: advances, challenges, and future perspectives",
+          "year": 2023,
+          "doi": "https://doi.org/10.3389/fmicb.2023.1304081",
+          "citations": 364
+        },
+        {
+          "title": "Theoretical Advances in Polariton Chemistry and Molecular Cavity Quantum Electrodynamics",
+          "year": 2023,
+          "doi": "https://doi.org/10.1021/acs.chemrev.2c00855",
+          "citations": 361
+        },
+        {
+          "title": "Modification of ground-state chemical reactivity via light–matter coherence in infrared cavities",
+          "year": 2023,
+          "doi": "https://doi.org/10.1126/science.ade7147",
+          "citations": 309
+        },
+        {
+          "title": "Observation of Bose–Einstein condensation of dipolar molecules",
+          "year": 2024,
+          "doi": "https://doi.org/10.1038/s41586-024-07492-z",
+          "citations": 291
         }
       ],
       "subtopics": [
         {
           "id": "T11177",
           "name": "Spectroscopy and Quantum Chemical Studies",
-          "works": 132108,
-          "citations": 3787980
+          "works": 82184,
+          "citations": 2062964
         },
         {
           "id": "T11965",
           "name": "Quantum, superfluid, helium dynamics",
-          "works": 90842,
-          "citations": 1267137
+          "works": 38006,
+          "citations": 615537
         }
       ]
     },
@@ -1186,190 +1185,189 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 10560
+          "works": 26510
         },
         {
           "year": 2012,
-          "works": 10762
+          "works": 27128
         },
         {
           "year": 2013,
-          "works": 11023
+          "works": 27999
         },
         {
           "year": 2014,
-          "works": 10418
+          "works": 27182
         },
         {
           "year": 2015,
-          "works": 10387
+          "works": 25920
         },
         {
           "year": 2016,
-          "works": 10549
+          "works": 27032
         },
         {
           "year": 2017,
-          "works": 10305
+          "works": 25618
         },
         {
           "year": 2018,
-          "works": 10459
+          "works": 26601
         },
         {
           "year": 2019,
-          "works": 10661
+          "works": 25068
         },
         {
           "year": 2020,
-          "works": 11335
+          "works": 27648
         },
         {
           "year": 2021,
-          "works": 10800
+          "works": 23623
         },
         {
           "year": 2022,
-          "works": 10102
+          "works": 21330
         },
         {
           "year": 2023,
-          "works": 10971
+          "works": 22106
         },
         {
           "year": 2024,
-          "works": 9572
+          "works": 21623
         },
         {
           "year": 2025,
-          "works": 12471
+          "works": 28616
         }
       ],
-      "works_total": 406151,
-      "growth_5y": 1.1,
-      "citations_total": 5190368,
+      "works_total": 1023141,
+      "growth_5y": 1.04,
+      "citations_total": 8962890,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 996
+          "works": 1752
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 440
+          "works": 928
         },
         {
-          "id": "I241749",
-          "name": "University of Cambridge",
-          "country": "GB",
-          "homepage": "https://www.cam.ac.uk",
-          "works": 294
+          "id": "I1313323035",
+          "name": "Russian Academy of Sciences",
+          "country": "RU",
+          "works": 612
         },
         {
-          "id": "I40347166",
-          "name": "University of Chicago",
-          "country": "US",
-          "homepage": "https://www.uchicago.edu",
-          "works": 281
-        },
-        {
-          "id": "I47508984",
-          "name": "Imperial College London",
-          "country": "GB",
-          "homepage": "https://www.imperial.ac.uk",
-          "works": 276
-        },
-        {
-          "id": "I40120149",
-          "name": "University of Oxford",
-          "country": "GB",
-          "homepage": "https://www.ox.ac.uk",
-          "works": 269
-        },
-        {
-          "id": "I136199984",
-          "name": "Harvard University",
-          "country": "US",
-          "homepage": "https://www.harvard.edu",
-          "works": 259
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
+          "country": "CN",
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 511
         },
         {
           "id": "I36258959",
           "name": "University of California San Diego",
           "country": "US",
           "homepage": "https://ucsd.edu",
-          "works": 245
+          "works": 499
+        },
+        {
+          "id": "I40120149",
+          "name": "University of Oxford",
+          "country": "GB",
+          "homepage": "https://www.ox.ac.uk",
+          "works": 483
+        },
+        {
+          "id": "I241749",
+          "name": "University of Cambridge",
+          "country": "GB",
+          "homepage": "https://www.cam.ac.uk",
+          "works": 481
+        },
+        {
+          "id": "I1299303238",
+          "name": "National Institutes of Health",
+          "country": "US",
+          "homepage": "https://www.nih.gov",
+          "works": 473
         },
         {
           "id": "I63966007",
           "name": "Massachusetts Institute of Technology",
           "country": "US",
           "homepage": "https://web.mit.edu",
-          "works": 244
+          "works": 456
         },
         {
           "id": "I183067930",
           "name": "Shanghai Jiao Tong University",
           "country": "CN",
           "homepage": "https://www.sjtu.edu.cn",
-          "works": 235
+          "works": 439
         }
       ],
       "top_venues": [
         {
-          "id": "S167262187",
-          "name": "Journal of Chemical Information and Modeling",
-          "works": 725
-        },
-        {
           "id": "S98085912",
           "name": "Biophysical Journal",
-          "works": 703
-        },
-        {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 575
-        },
-        {
-          "id": "S185621672",
-          "name": "The Journal of Physical Chemistry B",
-          "works": 481
-        },
-        {
-          "id": "S77047749",
-          "name": "The Journal of Chemical Physics",
-          "works": 407
-        },
-        {
-          "id": "S64187185",
-          "name": "Nature Communications",
-          "works": 386
-        },
-        {
-          "id": "S156919612",
-          "name": "Protein Science",
-          "works": 274
-        },
-        {
-          "id": "S10623703",
-          "name": "International Journal of Molecular Sciences",
-          "works": 273
+          "works": 3549
         },
         {
           "id": "S1336409049",
           "name": "eLife",
-          "works": 239
+          "works": 1756
         },
         {
-          "id": "S52395412",
-          "name": "Bioinformatics",
-          "works": 228
+          "id": "S77047749",
+          "name": "The Journal of Chemical Physics",
+          "works": 1704
+        },
+        {
+          "id": "S189701308",
+          "name": "Journal of Chemical Theory and Computation",
+          "works": 1245
+        },
+        {
+          "id": "S185621672",
+          "name": "The Journal of Physical Chemistry B",
+          "works": 1106
+        },
+        {
+          "id": "S167262187",
+          "name": "Journal of Chemical Information and Modeling",
+          "works": 949
+        },
+        {
+          "id": "S64187185",
+          "name": "Nature Communications",
+          "works": 848
+        },
+        {
+          "id": "S181332294",
+          "name": "Physical Chemistry Chemical Physics",
+          "works": 738
+        },
+        {
+          "id": "S10623703",
+          "name": "International Journal of Molecular Sciences",
+          "works": 713
+        },
+        {
+          "id": "S156919612",
+          "name": "Protein Science",
+          "works": 697
         }
       ],
       "top_papers": [
@@ -1377,45 +1375,45 @@
           "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
           "year": 2024,
           "doi": "https://doi.org/10.1038/s41586-024-07487-w",
-          "citations": 16139
+          "citations": 19998
         },
         {
-          "title": "UCSF ChimeraX : Tools for structure building and analysis",
+          "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+          "year": 2023,
+          "doi": "https://doi.org/10.1126/science.ade2574",
+          "citations": 7718
+        },
+        {
+          "title": "A comprehensive electron wavefunction analysis toolbox for chemists, Multiwfn",
+          "year": 2024,
+          "doi": "https://doi.org/10.1063/5.0216272",
+          "citations": 6058
+        },
+        {
+          "title": "UCSF ChimeraX: Tools for structure building and analysis",
           "year": 2023,
           "doi": "https://doi.org/10.1002/pro.4792",
-          "citations": 4786
-        },
-        {
-          "title": "Fast and accurate protein structure search with Foldseek",
-          "year": 2023,
-          "doi": "https://doi.org/10.1038/s41587-023-01773-0",
-          "citations": 2631
+          "citations": 5386
         },
         {
           "title": "De novo design of protein structure and function with RFdiffusion",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41586-023-06415-8",
-          "citations": 2281
-        },
-        {
-          "title": "AmberTools",
-          "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jcim.3c01153",
-          "citations": 2149
+          "citations": 3528
         }
       ],
       "subtopics": [
         {
           "id": "T10044",
           "name": "Protein Structure and Dynamics",
-          "works": 122868,
-          "citations": 4484833
+          "works": 225845,
+          "citations": 6831436
         },
         {
           "id": "T12044",
           "name": "Advanced Physical and Chemical Molecular Interactions",
-          "works": 61927,
-          "citations": 705535
+          "works": 67354,
+          "citations": 2131454
         }
       ]
     },
@@ -1424,190 +1422,189 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 7676
+          "works": 20012
         },
         {
           "year": 2012,
-          "works": 7834
+          "works": 20424
         },
         {
           "year": 2013,
-          "works": 7877
+          "works": 20888
         },
         {
           "year": 2014,
-          "works": 7469
+          "works": 20378
         },
         {
           "year": 2015,
-          "works": 7433
+          "works": 19501
         },
         {
           "year": 2016,
-          "works": 7513
+          "works": 20364
         },
         {
           "year": 2017,
-          "works": 7439
+          "works": 20011
         },
         {
           "year": 2018,
-          "works": 7524
+          "works": 20271
         },
         {
           "year": 2019,
-          "works": 7666
+          "works": 19682
         },
         {
           "year": 2020,
-          "works": 8631
+          "works": 22061
         },
         {
           "year": 2021,
-          "works": 8481
+          "works": 18226
         },
         {
           "year": 2022,
-          "works": 8276
+          "works": 16942
         },
         {
           "year": 2023,
-          "works": 8886
+          "works": 17355
         },
         {
           "year": 2024,
-          "works": 7508
+          "works": 17307
         },
         {
           "year": 2025,
-          "works": 7996
+          "works": 23598
         }
       ],
-      "works_total": 258585,
-      "growth_5y": 0.93,
-      "citations_total": 4484833,
+      "works_total": 685159,
+      "growth_5y": 1.07,
+      "citations_total": 6831436,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 762
+          "works": 1279
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 391
-        },
-        {
-          "id": "I241749",
-          "name": "University of Cambridge",
-          "country": "GB",
-          "homepage": "https://www.cam.ac.uk",
-          "works": 267
-        },
-        {
-          "id": "I40347166",
-          "name": "University of Chicago",
-          "country": "US",
-          "homepage": "https://www.uchicago.edu",
-          "works": 241
-        },
-        {
-          "id": "I136199984",
-          "name": "Harvard University",
-          "country": "US",
-          "homepage": "https://www.harvard.edu",
-          "works": 240
-        },
-        {
-          "id": "I36258959",
-          "name": "University of California San Diego",
-          "country": "US",
-          "homepage": "https://ucsd.edu",
-          "works": 236
-        },
-        {
-          "id": "I63966007",
-          "name": "Massachusetts Institute of Technology",
-          "country": "US",
-          "homepage": "https://web.mit.edu",
-          "works": 232
-        },
-        {
-          "id": "I183067930",
-          "name": "Shanghai Jiao Tong University",
-          "country": "CN",
-          "homepage": "https://www.sjtu.edu.cn",
-          "works": 219
-        },
-        {
-          "id": "I40120149",
-          "name": "University of Oxford",
-          "country": "GB",
-          "homepage": "https://www.ox.ac.uk",
-          "works": 219
+          "works": 687
         },
         {
           "id": "I1299303238",
           "name": "National Institutes of Health",
           "country": "US",
           "homepage": "https://www.nih.gov",
-          "works": 213
+          "works": 461
+        },
+        {
+          "id": "I1313323035",
+          "name": "Russian Academy of Sciences",
+          "country": "RU",
+          "works": 445
+        },
+        {
+          "id": "I40120149",
+          "name": "University of Oxford",
+          "country": "GB",
+          "homepage": "https://www.ox.ac.uk",
+          "works": 396
+        },
+        {
+          "id": "I36258959",
+          "name": "University of California San Diego",
+          "country": "US",
+          "homepage": "https://ucsd.edu",
+          "works": 394
+        },
+        {
+          "id": "I183067930",
+          "name": "Shanghai Jiao Tong University",
+          "country": "CN",
+          "homepage": "https://www.sjtu.edu.cn",
+          "works": 392
+        },
+        {
+          "id": "I63966007",
+          "name": "Massachusetts Institute of Technology",
+          "country": "US",
+          "homepage": "https://web.mit.edu",
+          "works": 384
+        },
+        {
+          "id": "I154526488",
+          "name": "Inserm",
+          "country": "FR",
+          "homepage": "https://www.inserm.fr",
+          "works": 381
+        },
+        {
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
+          "country": "CN",
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 377
         }
       ],
       "top_venues": [
         {
-          "id": "S167262187",
-          "name": "Journal of Chemical Information and Modeling",
-          "works": 724
-        },
-        {
           "id": "S98085912",
           "name": "Biophysical Journal",
-          "works": 701
-        },
-        {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 538
-        },
-        {
-          "id": "S185621672",
-          "name": "The Journal of Physical Chemistry B",
-          "works": 470
-        },
-        {
-          "id": "S64187185",
-          "name": "Nature Communications",
-          "works": 376
-        },
-        {
-          "id": "S77047749",
-          "name": "The Journal of Chemical Physics",
-          "works": 352
-        },
-        {
-          "id": "S156919612",
-          "name": "Protein Science",
-          "works": 274
-        },
-        {
-          "id": "S10623703",
-          "name": "International Journal of Molecular Sciences",
-          "works": 273
+          "works": 3536
         },
         {
           "id": "S1336409049",
           "name": "eLife",
-          "works": 239
+          "works": 1753
         },
         {
-          "id": "S52395412",
-          "name": "Bioinformatics",
-          "works": 228
+          "id": "S167262187",
+          "name": "Journal of Chemical Information and Modeling",
+          "works": 861
+        },
+        {
+          "id": "S185621672",
+          "name": "The Journal of Physical Chemistry B",
+          "works": 826
+        },
+        {
+          "id": "S64187185",
+          "name": "Nature Communications",
+          "works": 815
+        },
+        {
+          "id": "S156919612",
+          "name": "Protein Science",
+          "works": 697
+        },
+        {
+          "id": "S83853393",
+          "name": "International Journal of Biological Macromolecules",
+          "works": 678
+        },
+        {
+          "id": "S10623703",
+          "name": "International Journal of Molecular Sciences",
+          "works": 676
+        },
+        {
+          "id": "S140251998",
+          "name": "Journal of Biological Chemistry",
+          "works": 669
+        },
+        {
+          "id": "S189701308",
+          "name": "Journal of Chemical Theory and Computation",
+          "works": 550
         }
       ],
       "top_papers": [
@@ -1615,39 +1612,39 @@
           "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
           "year": 2024,
           "doi": "https://doi.org/10.1038/s41586-024-07487-w",
-          "citations": 16139
+          "citations": 19998
         },
         {
-          "title": "UCSF ChimeraX : Tools for structure building and analysis",
+          "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+          "year": 2023,
+          "doi": "https://doi.org/10.1126/science.ade2574",
+          "citations": 7718
+        },
+        {
+          "title": "UCSF ChimeraX: Tools for structure building and analysis",
           "year": 2023,
           "doi": "https://doi.org/10.1002/pro.4792",
-          "citations": 4786
-        },
-        {
-          "title": "Fast and accurate protein structure search with Foldseek",
-          "year": 2023,
-          "doi": "https://doi.org/10.1038/s41587-023-01773-0",
-          "citations": 2631
+          "citations": 5386
         },
         {
           "title": "De novo design of protein structure and function with RFdiffusion",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41586-023-06415-8",
-          "citations": 2281
+          "citations": 3528
         },
         {
-          "title": "AmberTools",
+          "title": "Fast and accurate protein structure search with Foldseek",
           "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jcim.3c01153",
-          "citations": 2149
+          "doi": "https://doi.org/10.1038/s41587-023-01773-0",
+          "citations": 3201
         }
       ],
       "subtopics": [
         {
           "id": "T10044",
           "name": "Protein Structure and Dynamics",
-          "works": 122868,
-          "citations": 4484833
+          "works": 225845,
+          "citations": 6831436
         }
       ]
     },
@@ -1656,229 +1653,229 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 2549
+          "works": 4027
         },
         {
           "year": 2012,
-          "works": 2658
+          "works": 4209
         },
         {
           "year": 2013,
-          "works": 2556
+          "works": 4149
         },
         {
           "year": 2014,
-          "works": 2765
+          "works": 4108
         },
         {
           "year": 2015,
-          "works": 2736
+          "works": 4089
         },
         {
           "year": 2016,
-          "works": 2652
+          "works": 4321
         },
         {
           "year": 2017,
-          "works": 2417
+          "works": 3817
         },
         {
           "year": 2018,
-          "works": 2531
+          "works": 3981
         },
         {
           "year": 2019,
-          "works": 2381
+          "works": 3634
         },
         {
           "year": 2020,
-          "works": 2451
+          "works": 3548
         },
         {
           "year": 2021,
-          "works": 2094
+          "works": 3074
         },
         {
           "year": 2022,
-          "works": 1851
+          "works": 2840
         },
         {
           "year": 2023,
-          "works": 1974
+          "works": 2672
         },
         {
           "year": 2024,
-          "works": 1959
+          "works": 2849
         },
         {
           "year": 2025,
-          "works": 2161
+          "works": 3229
         }
       ],
-      "works_total": 111025,
-      "growth_5y": 0.88,
-      "citations_total": 937062,
+      "works_total": 177171,
+      "growth_5y": 0.91,
+      "citations_total": 1582974,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 254
-        },
-        {
-          "id": "I39804081",
-          "name": "Sorbonne Université",
-          "country": "FR",
-          "homepage": "https://www.sorbonne-universite.fr",
-          "works": 89
+          "works": 364
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 87
+          "works": 200
         },
         {
           "id": "I1313323035",
           "name": "Russian Academy of Sciences",
           "country": "RU",
-          "works": 75
-        },
-        {
-          "id": "I277688954",
-          "name": "Université Paris-Saclay",
-          "country": "FR",
-          "homepage": "https://www.universite-paris-saclay.fr/",
-          "works": 50
+          "works": 150
         },
         {
           "id": "I4210165038",
           "name": "University of Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.ucas.ac.cn",
-          "works": 47
+          "works": 110
         },
         {
-          "id": "I2746051580",
-          "name": "Université Paris Sciences et Lettres",
+          "id": "I39804081",
+          "name": "Sorbonne Université",
           "country": "FR",
-          "homepage": "https://psl.eu",
-          "works": 46
+          "homepage": "https://www.sorbonne-universite.fr",
+          "works": 103
+        },
+        {
+          "id": "I19880235",
+          "name": "Lomonosov Moscow State University",
+          "country": "RU",
+          "homepage": "https://msu.ru/en/",
+          "works": 74
         },
         {
           "id": "I171892758",
           "name": "Forschungszentrum Jülich",
           "country": "DE",
           "homepage": "https://www.fz-juelich.de/",
-          "works": 42
+          "works": 71
         },
         {
-          "id": "I100066346",
-          "name": "University of Stuttgart",
-          "country": "DE",
-          "homepage": "https://www.uni-stuttgart.de/",
-          "works": 38
+          "id": "I148283060",
+          "name": "Lawrence Berkeley National Laboratory",
+          "country": "US",
+          "homepage": "https://www.lbl.gov/",
+          "works": 68
         },
         {
           "id": "I1289243028",
           "name": "Oak Ridge National Laboratory",
           "country": "US",
           "homepage": "https://www.ornl.gov",
-          "works": 36
+          "works": 63
+        },
+        {
+          "id": "I99065089",
+          "name": "Tsinghua University",
+          "country": "CN",
+          "homepage": "https://www.tsinghua.edu.cn",
+          "works": 62
         }
       ],
       "top_venues": [
         {
-          "id": "S77047749",
-          "name": "The Journal of Chemical Physics",
-          "works": 163
-        },
-        {
           "id": "S75741262",
           "name": "Langmuir",
-          "works": 120
+          "works": 310
+        },
+        {
+          "id": "S77047749",
+          "name": "The Journal of Chemical Physics",
+          "works": 240
         },
         {
           "id": "S185621672",
           "name": "The Journal of Physical Chemistry B",
-          "works": 90
-        },
-        {
-          "id": "S189140625",
-          "name": "Journal of Molecular Liquids",
-          "works": 88
+          "works": 178
         },
         {
           "id": "S6377669",
           "name": "Soft Matter",
-          "works": 82
+          "works": 167
         },
         {
           "id": "S177196338",
           "name": "Macromolecules",
-          "works": 81
+          "works": 158
+        },
+        {
+          "id": "S189140625",
+          "name": "Journal of Molecular Liquids",
+          "works": 132
+        },
+        {
+          "id": "S204609040",
+          "name": "Journal of Colloid and Interface Science",
+          "works": 118
         },
         {
           "id": "S22862804",
           "name": "Physics of Fluids",
-          "works": 72
-        },
-        {
-          "id": "S4210168594",
-          "name": "ECS Meeting Abstracts",
-          "works": 67
-        },
-        {
-          "id": "S4210235286",
-          "name": "Physical review. E",
-          "works": 59
+          "works": 110
         },
         {
           "id": "S94313546",
           "name": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
-          "works": 56
+          "works": 104
+        },
+        {
+          "id": "S98085912",
+          "name": "Biophysical Journal",
+          "works": 93
         }
       ],
       "top_papers": [
         {
-          "title": "On validity, physical meaning, mechanism insights and regression of adsorption kinetic models",
-          "year": 2023,
-          "doi": "https://doi.org/10.1016/j.molliq.2023.121416",
-          "citations": 372
+          "title": "Review of: \"Nano supercapacitor called (electrostatic) -- The total thickness of each < a i=4>electrostatic nanocapacitors only 25 nm\"",
+          "year": 2024,
+          "doi": "https://doi.org/10.32388/247k3y",
+          "citations": 434
         },
         {
-          "title": "A Review on the Adsorption Isotherms and Design Calculations for the Optimization of Adsorbent Mass and Contact Time",
+          "title": "Dynamic Light Scattering and Its Application to Control Nanoparticle Aggregation in Colloidal Systems: A Review",
           "year": 2023,
-          "doi": "https://doi.org/10.1021/acsomega.2c08155",
-          "citations": 356
+          "doi": "https://doi.org/10.3390/mi15010024",
+          "citations": 433
         },
         {
-          "title": "A Review of Particle Shape Effects on Material Properties for Various Engineering Applications: From Macro to Nanoscale",
+          "title": "Extreme dynamics in a biomolecular condensate",
           "year": 2023,
-          "doi": "https://doi.org/10.3390/min13010091",
-          "citations": 332
+          "doi": "https://doi.org/10.1038/s41586-023-06329-5",
+          "citations": 399
         },
         {
-          "title": "A critical review of adsorption isotherm models for aqueous contaminants: Curve characteristics, site energy distribution and common controversies",
+          "title": "Toughening Double‐Network Hydrogels by Polyelectrolytes",
           "year": 2023,
-          "doi": "https://doi.org/10.1016/j.jenvman.2022.117104",
-          "citations": 248
+          "doi": "https://doi.org/10.1002/adma.202301551",
+          "citations": 314
         },
         {
-          "title": "Fluids and Electrolytes under Confinement in Single-Digit Nanopores",
+          "title": "The pH dependent surface charging and points of zero charge. X. Update",
           "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.chemrev.2c00155",
-          "citations": 226
+          "doi": "https://doi.org/10.1016/j.cis.2023.102973",
+          "citations": 311
         }
       ],
       "subtopics": [
         {
           "id": "T12274",
           "name": "Electrostatics and Colloid Interactions",
-          "works": 46250,
-          "citations": 937062
+          "works": 60264,
+          "citations": 1582974
         }
       ]
     },
@@ -1887,190 +1884,189 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 2112
+          "works": 2549
         },
         {
           "year": 2012,
-          "works": 2400
+          "works": 2606
         },
         {
           "year": 2013,
-          "works": 2574
+          "works": 2861
         },
         {
           "year": 2014,
-          "works": 2845
+          "works": 7130
         },
         {
           "year": 2015,
-          "works": 3347
+          "works": 3360
         },
         {
           "year": 2016,
-          "works": 3936
+          "works": 5644
         },
         {
           "year": 2017,
-          "works": 4277
+          "works": 5010
         },
         {
           "year": 2018,
-          "works": 5292
+          "works": 5805
         },
         {
           "year": 2019,
-          "works": 8382
+          "works": 10737
         },
         {
           "year": 2020,
-          "works": 12358
+          "works": 41774
         },
         {
           "year": 2021,
-          "works": 10048
+          "works": 11269
         },
         {
           "year": 2022,
-          "works": 10565
+          "works": 12312
         },
         {
           "year": 2023,
-          "works": 13341
+          "works": 16055
         },
         {
           "year": 2024,
-          "works": 13401
+          "works": 19987
         },
         {
           "year": 2025,
-          "works": 21723
+          "works": 28897
         }
       ],
-      "works_total": 189265,
-      "growth_5y": 1.76,
-      "citations_total": 1102887,
+      "works_total": 262402,
+      "growth_5y": 0.69,
+      "citations_total": 1102674,
       "top_institutions": [
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 1158
+          "works": 1341
         },
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 633
-        },
-        {
-          "id": "I63966007",
-          "name": "Massachusetts Institute of Technology",
-          "country": "US",
-          "homepage": "https://web.mit.edu",
-          "works": 573
-        },
-        {
-          "id": "I126520041",
-          "name": "University of Science and Technology of China",
-          "country": "CN",
-          "homepage": "https://ustc.edu.cn",
-          "works": 528
-        },
-        {
-          "id": "I99065089",
-          "name": "Tsinghua University",
-          "country": "CN",
-          "homepage": "https://www.tsinghua.edu.cn",
-          "works": 520
-        },
-        {
-          "id": "I4210165038",
-          "name": "University of Chinese Academy of Sciences",
-          "country": "CN",
-          "homepage": "https://www.ucas.ac.cn",
-          "works": 471
+          "works": 782
         },
         {
           "id": "I76130692",
           "name": "Zhejiang University",
           "country": "CN",
           "homepage": "https://www.zju.edu.cn",
-          "works": 461
+          "works": 604
         },
         {
-          "id": "I20231570",
-          "name": "Peking University",
-          "country": "CN",
-          "homepage": "https://www.pku.edu.cn",
-          "works": 444
-        },
-        {
-          "id": "I148283060",
-          "name": "Lawrence Berkeley National Laboratory",
+          "id": "I63966007",
+          "name": "Massachusetts Institute of Technology",
           "country": "US",
-          "homepage": "https://www.lbl.gov/",
-          "works": 408
+          "homepage": "https://web.mit.edu",
+          "works": 582
         },
         {
-          "id": "I241749",
-          "name": "University of Cambridge",
-          "country": "GB",
-          "homepage": "https://www.cam.ac.uk",
-          "works": 400
+          "id": "I99065089",
+          "name": "Tsinghua University",
+          "country": "CN",
+          "homepage": "https://www.tsinghua.edu.cn",
+          "works": 582
+        },
+        {
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
+          "country": "CN",
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 556
+        },
+        {
+          "id": "I92403157",
+          "name": "University of Science and Technology Beijing",
+          "country": "CN",
+          "homepage": "https://www.ustb.edu.cn",
+          "works": 538
+        },
+        {
+          "id": "I82952536",
+          "name": "King Khalid University",
+          "country": "SA",
+          "works": 479
+        },
+        {
+          "id": "I126520041",
+          "name": "University of Science and Technology of China",
+          "country": "CN",
+          "homepage": "https://ustc.edu.cn",
+          "works": 456
+        },
+        {
+          "id": "I183067930",
+          "name": "Shanghai Jiao Tong University",
+          "country": "CN",
+          "homepage": "https://www.sjtu.edu.cn",
+          "works": 451
         }
       ],
       "top_venues": [
         {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 640
-        },
-        {
           "id": "S167262187",
           "name": "Journal of Chemical Information and Modeling",
-          "works": 619
-        },
-        {
-          "id": "S77047749",
-          "name": "The Journal of Chemical Physics",
-          "works": 586
-        },
-        {
-          "id": "S4210168594",
-          "name": "ECS Meeting Abstracts",
-          "works": 585
-        },
-        {
-          "id": "S4210232664",
-          "name": "npj Computational Materials",
-          "works": 442
-        },
-        {
-          "id": "S181332294",
-          "name": "Physical Chemistry Chemical Physics",
-          "works": 362
-        },
-        {
-          "id": "S95739953",
-          "name": "The Journal of Physical Chemistry C",
-          "works": 352
-        },
-        {
-          "id": "S4210202120",
-          "name": "Digital Discovery",
-          "works": 323
-        },
-        {
-          "id": "S64187185",
-          "name": "Nature Communications",
-          "works": 302
+          "works": 740
         },
         {
           "id": "S26018076",
           "name": "Computational Materials Science",
-          "works": 301
+          "works": 650
+        },
+        {
+          "id": "S196734849",
+          "name": "Scientific Reports",
+          "works": 625
+        },
+        {
+          "id": "S4210232664",
+          "name": "npj Computational Materials",
+          "works": 611
+        },
+        {
+          "id": "S2765035490",
+          "name": "Materials Today Communications",
+          "works": 564
+        },
+        {
+          "id": "S189701308",
+          "name": "Journal of Chemical Theory and Computation",
+          "works": 524
+        },
+        {
+          "id": "S77047749",
+          "name": "The Journal of Chemical Physics",
+          "works": 491
+        },
+        {
+          "id": "S4210202120",
+          "name": "Digital Discovery",
+          "works": 447
+        },
+        {
+          "id": "S95739953",
+          "name": "The Journal of Physical Chemistry C",
+          "works": 416
+        },
+        {
+          "id": "S181332294",
+          "name": "Physical Chemistry Chemical Physics",
+          "works": 394
         }
       ],
       "top_papers": [
@@ -2078,39 +2074,39 @@
           "title": "Scientific discovery in the age of artificial intelligence",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41586-023-06221-2",
-          "citations": 1798
+          "citations": 3038
         },
         {
-          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
-          "year": 2024,
-          "doi": "https://doi.org/10.1093/nar/gkae303",
-          "citations": 1578
+          "title": "Autonomous chemical research with large language models",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06792-0",
+          "citations": 2790
         },
         {
           "title": "Scaling deep learning for materials discovery",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41586-023-06735-9",
-          "citations": 1476
+          "citations": 2508
         },
         {
-          "title": "Implementation strategies in phonopy and phono3py",
-          "year": 2023,
-          "doi": "https://doi.org/10.1088/1361-648x/acd831",
-          "citations": 1341
-        },
-        {
-          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "title": "Augmenting large language models with chemistry tools",
           "year": 2024,
-          "doi": "https://doi.org/10.1093/nar/gkae236",
-          "citations": 1235
+          "doi": "https://doi.org/10.1038/s42256-024-00832-8",
+          "citations": 2478
+        },
+        {
+          "title": "An autonomous laboratory for the accelerated synthesis of inorganic materials",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06734-w",
+          "citations": 1676
         }
       ],
       "subtopics": [
         {
           "id": "T11948",
           "name": "Machine Learning in Materials Science",
-          "works": 120504,
-          "citations": 1102887
+          "works": 104957,
+          "citations": 1102674
         }
       ]
     },
@@ -2119,236 +2115,235 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 11000
+          "works": 10802
         },
         {
           "year": 2012,
-          "works": 12166
+          "works": 12936
         },
         {
           "year": 2013,
-          "works": 12858
+          "works": 13957
         },
         {
           "year": 2014,
-          "works": 12925
+          "works": 16896
         },
         {
           "year": 2015,
-          "works": 14032
+          "works": 13472
         },
         {
           "year": 2016,
-          "works": 15708
+          "works": 17459
         },
         {
           "year": 2017,
-          "works": 15582
+          "works": 16044
         },
         {
           "year": 2018,
-          "works": 17127
+          "works": 17408
         },
         {
           "year": 2019,
-          "works": 21182
+          "works": 23235
         },
         {
           "year": 2020,
-          "works": 30505
+          "works": 60260
         },
         {
           "year": 2021,
-          "works": 27607
+          "works": 29637
         },
         {
           "year": 2022,
-          "works": 28031
+          "works": 31272
         },
         {
           "year": 2023,
-          "works": 35885
+          "works": 36683
         },
         {
           "year": 2024,
-          "works": 32563
+          "works": 43035
         },
         {
           "year": 2025,
-          "works": 41452
+          "works": 57561
         }
       ],
-      "works_total": 524398,
-      "growth_5y": 1.36,
-      "citations_total": 4355368,
+      "works_total": 609757,
+      "growth_5y": 0.96,
+      "citations_total": 5173889,
       "top_institutions": [
+        {
+          "id": "I36258959",
+          "name": "University of California San Diego",
+          "country": "US",
+          "homepage": "https://ucsd.edu",
+          "works": 2567
+        },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 1723
-        },
-        {
-          "id": "I1294671590",
-          "name": "Centre National de la Recherche Scientifique",
-          "country": "FR",
-          "homepage": "https://www.cnrs.fr",
-          "works": 1125
+          "works": 2117
         },
         {
           "id": "I28022161",
           "name": "King Saud University",
           "country": "SA",
           "homepage": "https://ksu.edu.sa",
-          "works": 846
+          "works": 1490
+        },
+        {
+          "id": "I1294671590",
+          "name": "Centre National de la Recherche Scientifique",
+          "country": "FR",
+          "homepage": "https://www.cnrs.fr",
+          "works": 1251
         },
         {
           "id": "I76130692",
           "name": "Zhejiang University",
           "country": "CN",
           "homepage": "https://www.zju.edu.cn",
-          "works": 827
-        },
-        {
-          "id": "I63966007",
-          "name": "Massachusetts Institute of Technology",
-          "country": "US",
-          "homepage": "https://web.mit.edu",
-          "works": 745
+          "works": 1128
         },
         {
           "id": "I4210165038",
           "name": "University of Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.ucas.ac.cn",
-          "works": 735
-        },
-        {
-          "id": "I99065089",
-          "name": "Tsinghua University",
-          "country": "CN",
-          "homepage": "https://www.tsinghua.edu.cn",
-          "works": 708
-        },
-        {
-          "id": "I20231570",
-          "name": "Peking University",
-          "country": "CN",
-          "homepage": "https://www.pku.edu.cn",
-          "works": 677
-        },
-        {
-          "id": "I126520041",
-          "name": "University of Science and Technology of China",
-          "country": "CN",
-          "homepage": "https://ustc.edu.cn",
-          "works": 653
+          "works": 938
         },
         {
           "id": "I183067930",
           "name": "Shanghai Jiao Tong University",
           "country": "CN",
           "homepage": "https://www.sjtu.edu.cn",
-          "works": 630
+          "works": 936
+        },
+        {
+          "id": "I82952536",
+          "name": "King Khalid University",
+          "country": "SA",
+          "works": 875
+        },
+        {
+          "id": "I99065089",
+          "name": "Tsinghua University",
+          "country": "CN",
+          "homepage": "https://www.tsinghua.edu.cn",
+          "works": 867
+        },
+        {
+          "id": "I85461943",
+          "name": "Saveetha University",
+          "country": "IN",
+          "homepage": "https://www.saveetha.com",
+          "works": 779
         }
       ],
       "top_venues": [
         {
           "id": "S167262187",
           "name": "Journal of Chemical Information and Modeling",
-          "works": 1283
+          "works": 1807
         },
         {
           "id": "S196734849",
           "name": "Scientific Reports",
-          "works": 935
-        },
-        {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 754
+          "works": 1702
         },
         {
           "id": "S178711970",
           "name": "Journal of Biomolecular Structure and Dynamics",
-          "works": 683
+          "works": 1347
         },
         {
           "id": "S10623703",
           "name": "International Journal of Molecular Sciences",
-          "works": 650
+          "works": 884
         },
         {
-          "id": "S77047749",
-          "name": "The Journal of Chemical Physics",
-          "works": 617
+          "id": "S162030435",
+          "name": "Journal of Medicinal Chemistry",
+          "works": 867
         },
         {
-          "id": "S4210168594",
-          "name": "ECS Meeting Abstracts",
-          "works": 592
-        },
-        {
-          "id": "S203479135",
-          "name": "Journal of Molecular Structure",
-          "works": 553
+          "id": "S189701308",
+          "name": "Journal of Chemical Theory and Computation",
+          "works": 806
         },
         {
           "id": "S108911230",
           "name": "Molecules",
-          "works": 518
+          "works": 742
         },
         {
-          "id": "S64187185",
-          "name": "Nature Communications",
-          "works": 483
+          "id": "S4210239500",
+          "name": "ACS Omega",
+          "works": 735
+        },
+        {
+          "id": "S26018076",
+          "name": "Computational Materials Science",
+          "works": 650
+        },
+        {
+          "id": "S4210232664",
+          "name": "npj Computational Materials",
+          "works": 611
         }
       ],
       "top_papers": [
         {
-          "title": "The Gene Ontology knowledgebase in 2023",
-          "year": 2023,
-          "doi": "https://doi.org/10.1093/genetics/iyad031",
-          "citations": 2885
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+          "year": 2024,
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "citations": 19998
         },
         {
-          "title": "antiSMASH 7.0: new and improved predictions for detection, regulation, chemical structures and visualisation",
+          "title": "De novo design of protein structure and function with RFdiffusion",
           "year": 2023,
-          "doi": "https://doi.org/10.1093/nar/gkad344",
-          "citations": 2407
+          "doi": "https://doi.org/10.1038/s41586-023-06415-8",
+          "citations": 3528
         },
         {
           "title": "Scientific discovery in the age of artificial intelligence",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41586-023-06221-2",
-          "citations": 1798
+          "citations": 3038
         },
         {
-          "title": "DrugBank 6.0: the DrugBank Knowledgebase for 2024",
+          "title": "Autonomous chemical research with large language models",
           "year": 2023,
-          "doi": "https://doi.org/10.1093/nar/gkad976",
-          "citations": 1762
+          "doi": "https://doi.org/10.1038/s41586-023-06792-0",
+          "citations": 2790
         },
         {
-          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
-          "year": 2024,
-          "doi": "https://doi.org/10.1093/nar/gkae303",
-          "citations": 1578
+          "title": "Scaling deep learning for materials discovery",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06735-9",
+          "citations": 2508
         }
       ],
       "subtopics": [
         {
           "id": "T10211",
           "name": "Computational Drug Discovery Methods",
-          "works": 169020,
-          "citations": 3252481
+          "works": 201411,
+          "citations": 4071215
         },
         {
           "id": "T11948",
           "name": "Machine Learning in Materials Science",
-          "works": 120504,
-          "citations": 1102887
+          "works": 104957,
+          "citations": 1102674
         }
       ]
     },
@@ -2357,230 +2352,230 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 9098
+          "works": 8689
         },
         {
           "year": 2012,
-          "works": 9972
+          "works": 10774
         },
         {
           "year": 2013,
-          "works": 10492
+          "works": 11558
         },
         {
           "year": 2014,
-          "works": 10286
+          "works": 10197
         },
         {
           "year": 2015,
-          "works": 10937
+          "works": 10644
         },
         {
           "year": 2016,
-          "works": 12120
+          "works": 12388
         },
         {
           "year": 2017,
-          "works": 11732
+          "works": 11746
         },
         {
           "year": 2018,
-          "works": 12526
+          "works": 12614
         },
         {
           "year": 2019,
-          "works": 13847
+          "works": 13750
         },
         {
           "year": 2020,
-          "works": 19671
+          "works": 20302
         },
         {
           "year": 2021,
-          "works": 19471
+          "works": 20452
         },
         {
           "year": 2022,
-          "works": 19500
+          "works": 21214
         },
         {
           "year": 2023,
-          "works": 25170
+          "works": 23777
         },
         {
           "year": 2024,
-          "works": 21415
+          "works": 26977
         },
         {
           "year": 2025,
-          "works": 22671
+          "works": 34314
         }
       ],
-      "works_total": 357535,
-      "growth_5y": 1.15,
-      "citations_total": 3252481,
+      "works_total": 384970,
+      "growth_5y": 1.69,
+      "citations_total": 4071215,
       "top_institutions": [
+        {
+          "id": "I36258959",
+          "name": "University of California San Diego",
+          "country": "US",
+          "homepage": "https://ucsd.edu",
+          "works": 2475
+        },
         {
           "id": "I28022161",
           "name": "King Saud University",
           "country": "SA",
           "homepage": "https://ksu.edu.sa",
-          "works": 788
+          "works": 1135
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 742
-        },
-        {
-          "id": "I1294671590",
-          "name": "Centre National de la Recherche Scientifique",
-          "country": "FR",
-          "homepage": "https://www.cnrs.fr",
-          "works": 585
+          "works": 994
         },
         {
           "id": "I76130692",
           "name": "Zhejiang University",
           "country": "CN",
           "homepage": "https://www.zju.edu.cn",
-          "works": 507
-        },
-        {
-          "id": "I136199984",
-          "name": "Harvard University",
-          "country": "US",
-          "homepage": "https://www.harvard.edu",
-          "works": 430
-        },
-        {
-          "id": "I183067930",
-          "name": "Shanghai Jiao Tong University",
-          "country": "CN",
-          "homepage": "https://www.sjtu.edu.cn",
-          "works": 358
-        },
-        {
-          "id": "I4210165038",
-          "name": "University of Chinese Academy of Sciences",
-          "country": "CN",
-          "homepage": "https://www.ucas.ac.cn",
-          "works": 347
-        },
-        {
-          "id": "I63966007",
-          "name": "Massachusetts Institute of Technology",
-          "country": "US",
-          "homepage": "https://web.mit.edu",
-          "works": 343
+          "works": 712
         },
         {
           "id": "I85461943",
           "name": "Saveetha University",
           "country": "IN",
           "homepage": "https://www.saveetha.com",
-          "works": 335
+          "works": 619
         },
         {
-          "id": "I241749",
-          "name": "University of Cambridge",
-          "country": "GB",
-          "homepage": "https://www.cam.ac.uk",
-          "works": 334
+          "id": "I183067930",
+          "name": "Shanghai Jiao Tong University",
+          "country": "CN",
+          "homepage": "https://www.sjtu.edu.cn",
+          "works": 608
+        },
+        {
+          "id": "I1294671590",
+          "name": "Centre National de la Recherche Scientifique",
+          "country": "FR",
+          "homepage": "https://www.cnrs.fr",
+          "works": 564
+        },
+        {
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
+          "country": "CN",
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 491
+        },
+        {
+          "id": "I139660479",
+          "name": "Central South University",
+          "country": "CN",
+          "homepage": "https://www.csu.edu.cn",
+          "works": 429
+        },
+        {
+          "id": "I20231570",
+          "name": "Peking University",
+          "country": "CN",
+          "homepage": "https://www.pku.edu.cn",
+          "works": 423
         }
       ],
       "top_venues": [
         {
           "id": "S167262187",
           "name": "Journal of Chemical Information and Modeling",
-          "works": 1098
-        },
-        {
-          "id": "S196734849",
-          "name": "Scientific Reports",
-          "works": 774
+          "works": 1646
         },
         {
           "id": "S178711970",
           "name": "Journal of Biomolecular Structure and Dynamics",
-          "works": 682
+          "works": 1347
+        },
+        {
+          "id": "S196734849",
+          "name": "Scientific Reports",
+          "works": 1201
         },
         {
           "id": "S10623703",
           "name": "International Journal of Molecular Sciences",
-          "works": 628
+          "works": 873
         },
         {
-          "id": "S203479135",
-          "name": "Journal of Molecular Structure",
-          "works": 543
+          "id": "S162030435",
+          "name": "Journal of Medicinal Chemistry",
+          "works": 867
         },
         {
           "id": "S108911230",
           "name": "Molecules",
-          "works": 474
+          "works": 694
         },
         {
           "id": "S4210239500",
           "name": "ACS Omega",
-          "works": 378
+          "works": 595
         },
         {
-          "id": "S180838163",
-          "name": "Journal of Cheminformatics",
-          "works": 344
-        },
-        {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 314
+          "id": "S4210169613",
+          "name": "European Journal of Medicinal Chemistry",
+          "works": 535
         },
         {
           "id": "S132108250",
           "name": "Frontiers in Pharmacology",
-          "works": 310
+          "works": 509
+        },
+        {
+          "id": "S16322639",
+          "name": "Pharmaceuticals",
+          "works": 460
         }
       ],
       "top_papers": [
         {
-          "title": "The Gene Ontology knowledgebase in 2023",
-          "year": 2023,
-          "doi": "https://doi.org/10.1093/genetics/iyad031",
-          "citations": 2885
-        },
-        {
-          "title": "antiSMASH 7.0: new and improved predictions for detection, regulation, chemical structures and visualisation",
-          "year": 2023,
-          "doi": "https://doi.org/10.1093/nar/gkad344",
-          "citations": 2407
-        },
-        {
-          "title": "DrugBank 6.0: the DrugBank Knowledgebase for 2024",
-          "year": 2023,
-          "doi": "https://doi.org/10.1093/nar/gkad976",
-          "citations": 1762
-        },
-        {
-          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
           "year": 2024,
-          "doi": "https://doi.org/10.1093/nar/gkae303",
-          "citations": 1578
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "citations": 19998
         },
         {
-          "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+          "title": "De novo design of protein structure and function with RFdiffusion",
           "year": 2023,
-          "doi": "https://doi.org/10.1093/nar/gkad1004",
-          "citations": 1445
+          "doi": "https://doi.org/10.1038/s41586-023-06415-8",
+          "citations": 3528
+        },
+        {
+          "title": "Autonomous chemical research with large language models",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06792-0",
+          "citations": 2790
+        },
+        {
+          "title": "Scaling deep learning for materials discovery",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06735-9",
+          "citations": 2508
+        },
+        {
+          "title": "Augmenting large language models with chemistry tools",
+          "year": 2024,
+          "doi": "https://doi.org/10.1038/s42256-024-00832-8",
+          "citations": 2478
         }
       ],
       "subtopics": [
         {
           "id": "T10211",
           "name": "Computational Drug Discovery Methods",
-          "works": 169020,
-          "citations": 3252481
+          "works": 201411,
+          "citations": 4071215
         }
       ]
     },
@@ -2589,230 +2584,230 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 9098
+          "works": 8689
         },
         {
           "year": 2012,
-          "works": 9972
+          "works": 10774
         },
         {
           "year": 2013,
-          "works": 10492
+          "works": 11558
         },
         {
           "year": 2014,
-          "works": 10286
+          "works": 10197
         },
         {
           "year": 2015,
-          "works": 10937
+          "works": 10644
         },
         {
           "year": 2016,
-          "works": 12120
+          "works": 12388
         },
         {
           "year": 2017,
-          "works": 11732
+          "works": 11746
         },
         {
           "year": 2018,
-          "works": 12526
+          "works": 12614
         },
         {
           "year": 2019,
-          "works": 13847
+          "works": 13750
         },
         {
           "year": 2020,
-          "works": 19671
+          "works": 20302
         },
         {
           "year": 2021,
-          "works": 19471
+          "works": 20452
         },
         {
           "year": 2022,
-          "works": 19500
+          "works": 21214
         },
         {
           "year": 2023,
-          "works": 25170
+          "works": 23777
         },
         {
           "year": 2024,
-          "works": 21415
+          "works": 26977
         },
         {
           "year": 2025,
-          "works": 22671
+          "works": 34314
         }
       ],
-      "works_total": 357535,
-      "growth_5y": 1.15,
-      "citations_total": 3252481,
+      "works_total": 384970,
+      "growth_5y": 1.69,
+      "citations_total": 4071215,
       "top_institutions": [
+        {
+          "id": "I36258959",
+          "name": "University of California San Diego",
+          "country": "US",
+          "homepage": "https://ucsd.edu",
+          "works": 2475
+        },
         {
           "id": "I28022161",
           "name": "King Saud University",
           "country": "SA",
           "homepage": "https://ksu.edu.sa",
-          "works": 788
+          "works": 1135
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 742
-        },
-        {
-          "id": "I1294671590",
-          "name": "Centre National de la Recherche Scientifique",
-          "country": "FR",
-          "homepage": "https://www.cnrs.fr",
-          "works": 585
+          "works": 994
         },
         {
           "id": "I76130692",
           "name": "Zhejiang University",
           "country": "CN",
           "homepage": "https://www.zju.edu.cn",
-          "works": 507
-        },
-        {
-          "id": "I136199984",
-          "name": "Harvard University",
-          "country": "US",
-          "homepage": "https://www.harvard.edu",
-          "works": 430
-        },
-        {
-          "id": "I183067930",
-          "name": "Shanghai Jiao Tong University",
-          "country": "CN",
-          "homepage": "https://www.sjtu.edu.cn",
-          "works": 358
-        },
-        {
-          "id": "I4210165038",
-          "name": "University of Chinese Academy of Sciences",
-          "country": "CN",
-          "homepage": "https://www.ucas.ac.cn",
-          "works": 347
-        },
-        {
-          "id": "I63966007",
-          "name": "Massachusetts Institute of Technology",
-          "country": "US",
-          "homepage": "https://web.mit.edu",
-          "works": 343
+          "works": 712
         },
         {
           "id": "I85461943",
           "name": "Saveetha University",
           "country": "IN",
           "homepage": "https://www.saveetha.com",
-          "works": 335
+          "works": 619
         },
         {
-          "id": "I241749",
-          "name": "University of Cambridge",
-          "country": "GB",
-          "homepage": "https://www.cam.ac.uk",
-          "works": 334
+          "id": "I183067930",
+          "name": "Shanghai Jiao Tong University",
+          "country": "CN",
+          "homepage": "https://www.sjtu.edu.cn",
+          "works": 608
+        },
+        {
+          "id": "I1294671590",
+          "name": "Centre National de la Recherche Scientifique",
+          "country": "FR",
+          "homepage": "https://www.cnrs.fr",
+          "works": 564
+        },
+        {
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
+          "country": "CN",
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 491
+        },
+        {
+          "id": "I139660479",
+          "name": "Central South University",
+          "country": "CN",
+          "homepage": "https://www.csu.edu.cn",
+          "works": 429
+        },
+        {
+          "id": "I20231570",
+          "name": "Peking University",
+          "country": "CN",
+          "homepage": "https://www.pku.edu.cn",
+          "works": 423
         }
       ],
       "top_venues": [
         {
           "id": "S167262187",
           "name": "Journal of Chemical Information and Modeling",
-          "works": 1098
-        },
-        {
-          "id": "S196734849",
-          "name": "Scientific Reports",
-          "works": 774
+          "works": 1646
         },
         {
           "id": "S178711970",
           "name": "Journal of Biomolecular Structure and Dynamics",
-          "works": 682
+          "works": 1347
+        },
+        {
+          "id": "S196734849",
+          "name": "Scientific Reports",
+          "works": 1201
         },
         {
           "id": "S10623703",
           "name": "International Journal of Molecular Sciences",
-          "works": 628
+          "works": 873
         },
         {
-          "id": "S203479135",
-          "name": "Journal of Molecular Structure",
-          "works": 543
+          "id": "S162030435",
+          "name": "Journal of Medicinal Chemistry",
+          "works": 867
         },
         {
           "id": "S108911230",
           "name": "Molecules",
-          "works": 474
+          "works": 694
         },
         {
           "id": "S4210239500",
           "name": "ACS Omega",
-          "works": 378
+          "works": 595
         },
         {
-          "id": "S180838163",
-          "name": "Journal of Cheminformatics",
-          "works": 344
-        },
-        {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 314
+          "id": "S4210169613",
+          "name": "European Journal of Medicinal Chemistry",
+          "works": 535
         },
         {
           "id": "S132108250",
           "name": "Frontiers in Pharmacology",
-          "works": 310
+          "works": 509
+        },
+        {
+          "id": "S16322639",
+          "name": "Pharmaceuticals",
+          "works": 460
         }
       ],
       "top_papers": [
         {
-          "title": "The Gene Ontology knowledgebase in 2023",
-          "year": 2023,
-          "doi": "https://doi.org/10.1093/genetics/iyad031",
-          "citations": 2885
-        },
-        {
-          "title": "antiSMASH 7.0: new and improved predictions for detection, regulation, chemical structures and visualisation",
-          "year": 2023,
-          "doi": "https://doi.org/10.1093/nar/gkad344",
-          "citations": 2407
-        },
-        {
-          "title": "DrugBank 6.0: the DrugBank Knowledgebase for 2024",
-          "year": 2023,
-          "doi": "https://doi.org/10.1093/nar/gkad976",
-          "citations": 1762
-        },
-        {
-          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
+          "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
           "year": 2024,
-          "doi": "https://doi.org/10.1093/nar/gkae303",
-          "citations": 1578
+          "doi": "https://doi.org/10.1038/s41586-024-07487-w",
+          "citations": 19998
         },
         {
-          "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+          "title": "De novo design of protein structure and function with RFdiffusion",
           "year": 2023,
-          "doi": "https://doi.org/10.1093/nar/gkad1004",
-          "citations": 1445
+          "doi": "https://doi.org/10.1038/s41586-023-06415-8",
+          "citations": 3528
+        },
+        {
+          "title": "Autonomous chemical research with large language models",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06792-0",
+          "citations": 2790
+        },
+        {
+          "title": "Scaling deep learning for materials discovery",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06735-9",
+          "citations": 2508
+        },
+        {
+          "title": "Augmenting large language models with chemistry tools",
+          "year": 2024,
+          "doi": "https://doi.org/10.1038/s42256-024-00832-8",
+          "citations": 2478
         }
       ],
       "subtopics": [
         {
           "id": "T10211",
           "name": "Computational Drug Discovery Methods",
-          "works": 169020,
-          "citations": 3252481
+          "works": 201411,
+          "citations": 4071215
         }
       ]
     },
@@ -2821,190 +2816,189 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 2112
+          "works": 2549
         },
         {
           "year": 2012,
-          "works": 2400
+          "works": 2606
         },
         {
           "year": 2013,
-          "works": 2574
+          "works": 2861
         },
         {
           "year": 2014,
-          "works": 2845
+          "works": 7130
         },
         {
           "year": 2015,
-          "works": 3347
+          "works": 3360
         },
         {
           "year": 2016,
-          "works": 3936
+          "works": 5644
         },
         {
           "year": 2017,
-          "works": 4277
+          "works": 5010
         },
         {
           "year": 2018,
-          "works": 5292
+          "works": 5805
         },
         {
           "year": 2019,
-          "works": 8382
+          "works": 10737
         },
         {
           "year": 2020,
-          "works": 12358
+          "works": 41774
         },
         {
           "year": 2021,
-          "works": 10048
+          "works": 11269
         },
         {
           "year": 2022,
-          "works": 10565
+          "works": 12312
         },
         {
           "year": 2023,
-          "works": 13341
+          "works": 16055
         },
         {
           "year": 2024,
-          "works": 13401
+          "works": 19987
         },
         {
           "year": 2025,
-          "works": 21723
+          "works": 28897
         }
       ],
-      "works_total": 189265,
-      "growth_5y": 1.76,
-      "citations_total": 1102887,
+      "works_total": 262402,
+      "growth_5y": 0.69,
+      "citations_total": 1102674,
       "top_institutions": [
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 1158
+          "works": 1341
         },
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 633
-        },
-        {
-          "id": "I63966007",
-          "name": "Massachusetts Institute of Technology",
-          "country": "US",
-          "homepage": "https://web.mit.edu",
-          "works": 573
-        },
-        {
-          "id": "I126520041",
-          "name": "University of Science and Technology of China",
-          "country": "CN",
-          "homepage": "https://ustc.edu.cn",
-          "works": 528
-        },
-        {
-          "id": "I99065089",
-          "name": "Tsinghua University",
-          "country": "CN",
-          "homepage": "https://www.tsinghua.edu.cn",
-          "works": 520
-        },
-        {
-          "id": "I4210165038",
-          "name": "University of Chinese Academy of Sciences",
-          "country": "CN",
-          "homepage": "https://www.ucas.ac.cn",
-          "works": 471
+          "works": 782
         },
         {
           "id": "I76130692",
           "name": "Zhejiang University",
           "country": "CN",
           "homepage": "https://www.zju.edu.cn",
-          "works": 461
+          "works": 604
         },
         {
-          "id": "I20231570",
-          "name": "Peking University",
-          "country": "CN",
-          "homepage": "https://www.pku.edu.cn",
-          "works": 444
-        },
-        {
-          "id": "I148283060",
-          "name": "Lawrence Berkeley National Laboratory",
+          "id": "I63966007",
+          "name": "Massachusetts Institute of Technology",
           "country": "US",
-          "homepage": "https://www.lbl.gov/",
-          "works": 408
+          "homepage": "https://web.mit.edu",
+          "works": 582
         },
         {
-          "id": "I241749",
-          "name": "University of Cambridge",
-          "country": "GB",
-          "homepage": "https://www.cam.ac.uk",
-          "works": 400
+          "id": "I99065089",
+          "name": "Tsinghua University",
+          "country": "CN",
+          "homepage": "https://www.tsinghua.edu.cn",
+          "works": 582
+        },
+        {
+          "id": "I4210165038",
+          "name": "University of Chinese Academy of Sciences",
+          "country": "CN",
+          "homepage": "https://www.ucas.ac.cn",
+          "works": 556
+        },
+        {
+          "id": "I92403157",
+          "name": "University of Science and Technology Beijing",
+          "country": "CN",
+          "homepage": "https://www.ustb.edu.cn",
+          "works": 538
+        },
+        {
+          "id": "I82952536",
+          "name": "King Khalid University",
+          "country": "SA",
+          "works": 479
+        },
+        {
+          "id": "I126520041",
+          "name": "University of Science and Technology of China",
+          "country": "CN",
+          "homepage": "https://ustc.edu.cn",
+          "works": 456
+        },
+        {
+          "id": "I183067930",
+          "name": "Shanghai Jiao Tong University",
+          "country": "CN",
+          "homepage": "https://www.sjtu.edu.cn",
+          "works": 451
         }
       ],
       "top_venues": [
         {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 640
-        },
-        {
           "id": "S167262187",
           "name": "Journal of Chemical Information and Modeling",
-          "works": 619
-        },
-        {
-          "id": "S77047749",
-          "name": "The Journal of Chemical Physics",
-          "works": 586
-        },
-        {
-          "id": "S4210168594",
-          "name": "ECS Meeting Abstracts",
-          "works": 585
-        },
-        {
-          "id": "S4210232664",
-          "name": "npj Computational Materials",
-          "works": 442
-        },
-        {
-          "id": "S181332294",
-          "name": "Physical Chemistry Chemical Physics",
-          "works": 362
-        },
-        {
-          "id": "S95739953",
-          "name": "The Journal of Physical Chemistry C",
-          "works": 352
-        },
-        {
-          "id": "S4210202120",
-          "name": "Digital Discovery",
-          "works": 323
-        },
-        {
-          "id": "S64187185",
-          "name": "Nature Communications",
-          "works": 302
+          "works": 740
         },
         {
           "id": "S26018076",
           "name": "Computational Materials Science",
-          "works": 301
+          "works": 650
+        },
+        {
+          "id": "S196734849",
+          "name": "Scientific Reports",
+          "works": 625
+        },
+        {
+          "id": "S4210232664",
+          "name": "npj Computational Materials",
+          "works": 611
+        },
+        {
+          "id": "S2765035490",
+          "name": "Materials Today Communications",
+          "works": 564
+        },
+        {
+          "id": "S189701308",
+          "name": "Journal of Chemical Theory and Computation",
+          "works": 524
+        },
+        {
+          "id": "S77047749",
+          "name": "The Journal of Chemical Physics",
+          "works": 491
+        },
+        {
+          "id": "S4210202120",
+          "name": "Digital Discovery",
+          "works": 447
+        },
+        {
+          "id": "S95739953",
+          "name": "The Journal of Physical Chemistry C",
+          "works": 416
+        },
+        {
+          "id": "S181332294",
+          "name": "Physical Chemistry Chemical Physics",
+          "works": 394
         }
       ],
       "top_papers": [
@@ -3012,39 +3006,39 @@
           "title": "Scientific discovery in the age of artificial intelligence",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41586-023-06221-2",
-          "citations": 1798
+          "citations": 3038
         },
         {
-          "title": "ProTox 3.0: a webserver for the prediction of toxicity of chemicals",
-          "year": 2024,
-          "doi": "https://doi.org/10.1093/nar/gkae303",
-          "citations": 1578
+          "title": "Autonomous chemical research with large language models",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06792-0",
+          "citations": 2790
         },
         {
           "title": "Scaling deep learning for materials discovery",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41586-023-06735-9",
-          "citations": 1476
+          "citations": 2508
         },
         {
-          "title": "Implementation strategies in phonopy and phono3py",
-          "year": 2023,
-          "doi": "https://doi.org/10.1088/1361-648x/acd831",
-          "citations": 1341
-        },
-        {
-          "title": "ADMETlab 3.0: an updated comprehensive online ADMET prediction platform enhanced with broader coverage, improved performance, API functionality and decision support",
+          "title": "Augmenting large language models with chemistry tools",
           "year": 2024,
-          "doi": "https://doi.org/10.1093/nar/gkae236",
-          "citations": 1235
+          "doi": "https://doi.org/10.1038/s42256-024-00832-8",
+          "citations": 2478
+        },
+        {
+          "title": "An autonomous laboratory for the accelerated synthesis of inorganic materials",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06734-w",
+          "citations": 1676
         }
       ],
       "subtopics": [
         {
           "id": "T11948",
           "name": "Machine Learning in Materials Science",
-          "works": 120504,
-          "citations": 1102887
+          "works": 104957,
+          "citations": 1102674
         }
       ]
     },
@@ -3053,246 +3047,246 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 27664
+          "works": 27999
         },
         {
           "year": 2012,
-          "works": 28069
+          "works": 27758
         },
         {
           "year": 2013,
-          "works": 28651
+          "works": 29808
         },
         {
           "year": 2014,
-          "works": 28664
+          "works": 30155
         },
         {
           "year": 2015,
-          "works": 28277
+          "works": 30570
         },
         {
           "year": 2016,
-          "works": 27710
+          "works": 31023
         },
         {
           "year": 2017,
-          "works": 28163
+          "works": 29702
         },
         {
           "year": 2018,
-          "works": 27496
+          "works": 30122
         },
         {
           "year": 2019,
-          "works": 28629
+          "works": 30197
         },
         {
           "year": 2020,
-          "works": 31403
+          "works": 30200
         },
         {
           "year": 2021,
-          "works": 27746
+          "works": 28735
         },
         {
           "year": 2022,
-          "works": 28969
+          "works": 27864
         },
         {
           "year": 2023,
-          "works": 31327
+          "works": 28271
         },
         {
           "year": 2024,
-          "works": 37695
+          "works": 30706
         },
         {
           "year": 2025,
-          "works": 39547
+          "works": 35208
         }
       ],
-      "works_total": 1057617,
-      "growth_5y": 1.26,
-      "citations_total": 9502702,
+      "works_total": 1155879,
+      "growth_5y": 1.17,
+      "citations_total": 11766447,
       "top_institutions": [
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 5929
+          "works": 5709
         },
         {
           "id": "I4210165038",
           "name": "University of Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.ucas.ac.cn",
-          "works": 2358
+          "works": 2351
         },
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 1825
+          "works": 2011
         },
         {
           "id": "I126520041",
           "name": "University of Science and Technology of China",
           "country": "CN",
           "homepage": "https://ustc.edu.cn",
-          "works": 1623
+          "works": 1612
         },
         {
-          "id": "I162868743",
-          "name": "Tianjin University",
-          "country": "CN",
-          "homepage": "https://www.tju.edu.cn/",
-          "works": 1473
+          "id": "I1313323035",
+          "name": "Russian Academy of Sciences",
+          "country": "RU",
+          "works": 1270
         },
         {
-          "id": "I99065089",
-          "name": "Tsinghua University",
+          "id": "I180585399",
+          "name": "Dalian Institute of Chemical Physics",
           "country": "CN",
-          "homepage": "https://www.tsinghua.edu.cn",
-          "works": 1413
+          "works": 1221
         },
         {
           "id": "I76130692",
           "name": "Zhejiang University",
           "country": "CN",
           "homepage": "https://www.zju.edu.cn",
-          "works": 1336
+          "works": 1161
         },
         {
-          "id": "I1313323035",
-          "name": "Russian Academy of Sciences",
-          "country": "RU",
-          "works": 1297
-        },
-        {
-          "id": "I180585399",
-          "name": "Dalian Institute of Chemical Physics",
+          "id": "I99065089",
+          "name": "Tsinghua University",
           "country": "CN",
-          "works": 1155
+          "homepage": "https://www.tsinghua.edu.cn",
+          "works": 1139
+        },
+        {
+          "id": "I162868743",
+          "name": "Tianjin University",
+          "country": "CN",
+          "homepage": "https://www.tju.edu.cn/",
+          "works": 1038
         },
         {
           "id": "I143593769",
           "name": "East China University of Science and Technology",
           "country": "CN",
           "homepage": "https://www2.ecust.edu.cn/_t41/main.htm",
-          "works": 1134
+          "works": 1032
         }
       ],
       "top_venues": [
         {
-          "id": "S149937609",
-          "name": "Chemical Engineering Journal",
-          "works": 2384
-        },
-        {
-          "id": "S164770093",
-          "name": "Fuel",
-          "works": 2027
-        },
-        {
-          "id": "S48860480",
-          "name": "International Journal of Hydrogen Energy",
-          "works": 1652
-        },
-        {
           "id": "S37391459",
           "name": "ACS Catalysis",
-          "works": 1397
+          "works": 1835
         },
         {
-          "id": "S69753523",
-          "name": "Separation and Purification Technology",
-          "works": 1308
+          "id": "S149937609",
+          "name": "Chemical Engineering Journal",
+          "works": 1747
         },
         {
           "id": "S4210200754",
           "name": "Angewandte Chemie",
-          "works": 1239
-        },
-        {
-          "id": "S134307298",
-          "name": "Applied Catalysis B: Environmental",
-          "works": 1170
+          "works": 1727
         },
         {
           "id": "S67393510",
           "name": "Angewandte Chemie International Edition",
-          "works": 1169
+          "works": 1719
+        },
+        {
+          "id": "S111155417",
+          "name": "Journal of the American Chemical Society",
+          "works": 1694
         },
         {
           "id": "S171072222",
           "name": "Inorganic Chemistry",
-          "works": 1151
+          "works": 1458
         },
         {
-          "id": "S2764859491",
-          "name": "Journal of environmental chemical engineering",
-          "works": 1148
+          "id": "S166159787",
+          "name": "Dalton Transactions",
+          "works": 1176
+        },
+        {
+          "id": "S164770093",
+          "name": "Fuel",
+          "works": 1066
+        },
+        {
+          "id": "S206633562",
+          "name": "ChemCatChem",
+          "works": 971
+        },
+        {
+          "id": "S2738539744",
+          "name": "Catalysts",
+          "works": 969
         }
       ],
       "top_papers": [
         {
-          "title": "Photocatalytic CO2 reduction",
+          "title": "Oxygen Evolution/Reduction Reaction Catalysts: From In Situ Monitoring and Reaction Mechanisms to Rational Design",
           "year": 2023,
-          "doi": "https://doi.org/10.1038/s43586-023-00243-w",
-          "citations": 838
-        },
-        {
-          "title": "Bimetallic Sites for Catalysis: From Binuclear Metal Sites to Bimetallic Nanoclusters and Nanoparticles",
-          "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.chemrev.2c00733",
-          "citations": 694
-        },
-        {
-          "title": "Assessing the Use of Probes and Quenchers for Understanding the Reactive Species in Advanced Oxidation Processes",
-          "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.est.2c09338",
-          "citations": 626
-        },
-        {
-          "title": "Facile microwave-assisted synthesis of Sb2O3-CuO nanocomposites for catalytic degradation of p-nitrophenol",
-          "year": 2024,
-          "doi": "https://doi.org/10.1016/j.molliq.2024.125503",
-          "citations": 603
+          "doi": "https://doi.org/10.1021/acs.chemrev.2c00515",
+          "citations": 867
         },
         {
           "title": "Revealing the role of interfacial water and key intermediates at ruthenium surfaces in the alkaline hydrogen evolution reaction",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41467-023-41030-1",
-          "citations": 584
+          "citations": 729
+        },
+        {
+          "title": "Bimetallic Sites for Catalysis: From Binuclear Metal Sites to Bimetallic Nanoclusters and Nanoparticles",
+          "year": 2023,
+          "doi": "https://doi.org/10.1021/acs.chemrev.2c00733",
+          "citations": 729
+        },
+        {
+          "title": "A strongly coupled Ru–CrOx cluster–cluster heterostructure for efficient alkaline hydrogen electrocatalysis",
+          "year": 2024,
+          "doi": "https://doi.org/10.1038/s41929-024-01126-3",
+          "citations": 707
+        },
+        {
+          "title": "H2O2 generation from O2 and H2O on a near-infrared absorbing porphyrin supramolecular photocatalyst",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41560-023-01218-7",
+          "citations": 674
         }
       ],
       "subtopics": [
         {
-          "id": "T10192",
-          "name": "Catalytic Processes in Materials Science",
-          "works": 219677,
-          "citations": 4921577
-        },
-        {
           "id": "T10092",
           "name": "Organometallic Complex Synthesis and Catalysis",
-          "works": 116847,
-          "citations": 2158745
+          "works": 184890,
+          "citations": 3863096
+        },
+        {
+          "id": "T10192",
+          "name": "Catalytic Processes in Materials Science",
+          "works": 137111,
+          "citations": 3702809
         },
         {
           "id": "T10353",
           "name": "Zeolite Catalysis and Synthesis",
-          "works": 81169,
-          "citations": 1655181
+          "works": 117477,
+          "citations": 2378509
         },
         {
           "id": "T11747",
           "name": "Metal-Catalyzed Oxygenation Mechanisms",
-          "works": 33236,
-          "citations": 767199
+          "works": 54841,
+          "citations": 1822033
         }
       ]
     },
@@ -3301,248 +3295,248 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 17212
+          "works": 19365
         },
         {
           "year": 2012,
-          "works": 19320
+          "works": 22110
         },
         {
           "year": 2013,
-          "works": 22878
+          "works": 26606
         },
         {
           "year": 2014,
-          "works": 26848
+          "works": 31974
         },
         {
           "year": 2015,
-          "works": 28353
+          "works": 32214
         },
         {
           "year": 2016,
-          "works": 32039
+          "works": 39259
         },
         {
           "year": 2017,
-          "works": 33012
+          "works": 37631
         },
         {
           "year": 2018,
-          "works": 36678
+          "works": 41770
         },
         {
           "year": 2019,
-          "works": 42141
+          "works": 47972
         },
         {
           "year": 2020,
-          "works": 49411
+          "works": 58120
         },
         {
           "year": 2021,
-          "works": 48741
+          "works": 52801
         },
         {
           "year": 2022,
-          "works": 57277
+          "works": 58318
         },
         {
           "year": 2023,
-          "works": 63007
+          "works": 65159
         },
         {
           "year": 2024,
-          "works": 71748
+          "works": 80730
         },
         {
           "year": 2025,
-          "works": 80689
+          "works": 97349
         }
       ],
-      "works_total": 848094,
-      "growth_5y": 1.63,
-      "citations_total": 16890349,
+      "works_total": 1005085,
+      "growth_5y": 1.67,
+      "citations_total": 18595719,
       "top_institutions": [
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 12316
+          "works": 12567
         },
         {
           "id": "I4210165038",
           "name": "University of Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.ucas.ac.cn",
-          "works": 4133
+          "works": 4217
         },
         {
           "id": "I99065089",
           "name": "Tsinghua University",
           "country": "CN",
           "homepage": "https://www.tsinghua.edu.cn",
-          "works": 4029
+          "works": 4052
         },
         {
           "id": "I126520041",
           "name": "University of Science and Technology of China",
           "country": "CN",
           "homepage": "https://ustc.edu.cn",
-          "works": 3894
+          "works": 3970
         },
         {
           "id": "I139660479",
           "name": "Central South University",
           "country": "CN",
           "homepage": "https://www.csu.edu.cn",
-          "works": 3315
-        },
-        {
-          "id": "I76130692",
-          "name": "Zhejiang University",
-          "country": "CN",
-          "homepage": "https://www.zju.edu.cn",
-          "works": 2513
-        },
-        {
-          "id": "I162868743",
-          "name": "Tianjin University",
-          "country": "CN",
-          "homepage": "https://www.tju.edu.cn/",
-          "works": 2503
+          "works": 3129
         },
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 2475
+          "works": 2592
         },
         {
-          "id": "I204983213",
-          "name": "Harbin Institute of Technology",
+          "id": "I162868743",
+          "name": "Tianjin University",
           "country": "CN",
-          "homepage": "https://www.hit.edu.cn",
-          "works": 2438
+          "homepage": "https://www.tju.edu.cn/",
+          "works": 2579
         },
         {
           "id": "I87445476",
           "name": "Xi'an Jiaotong University",
           "country": "CN",
           "homepage": "https://www.xjtu.edu.cn",
-          "works": 2432
+          "works": 2563
+        },
+        {
+          "id": "I76130692",
+          "name": "Zhejiang University",
+          "country": "CN",
+          "homepage": "https://www.zju.edu.cn",
+          "works": 2479
+        },
+        {
+          "id": "I183067930",
+          "name": "Shanghai Jiao Tong University",
+          "country": "CN",
+          "homepage": "https://www.sjtu.edu.cn",
+          "works": 2457
         }
       ],
       "top_venues": [
         {
-          "id": "S4210168594",
-          "name": "ECS Meeting Abstracts",
-          "works": 7022
+          "id": "S2764865925",
+          "name": "Journal of Energy Storage",
+          "works": 6019
         },
         {
           "id": "S149937609",
           "name": "Chemical Engineering Journal",
-          "works": 5642
-        },
-        {
-          "id": "S2764865925",
-          "name": "Journal of Energy Storage",
-          "works": 5546
+          "works": 5995
         },
         {
           "id": "S94619837",
           "name": "Small",
-          "works": 3956
-        },
-        {
-          "id": "S177147899",
-          "name": "Journal of Power Sources",
-          "works": 3888
+          "works": 4300
         },
         {
           "id": "S135204980",
           "name": "Advanced Functional Materials",
-          "works": 3852
+          "works": 4113
+        },
+        {
+          "id": "S177147899",
+          "name": "Journal of Power Sources",
+          "works": 4039
         },
         {
           "id": "S48860480",
           "name": "International Journal of Hydrogen Energy",
-          "works": 3627
+          "works": 4029
         },
         {
           "id": "S2764437742",
           "name": "Journal of Materials Chemistry A",
-          "works": 3397
+          "works": 3950
         },
         {
           "id": "S67393510",
           "name": "Angewandte Chemie International Edition",
-          "works": 3280
+          "works": 3552
         },
         {
           "id": "S4210200754",
           "name": "Angewandte Chemie",
-          "works": 3154
+          "works": 3515
+        },
+        {
+          "id": "S164001016",
+          "name": "ACS Applied Materials & Interfaces",
+          "works": 3362
         }
       ],
       "top_papers": [
         {
+          "title": "Electrochemical Impedance Spectroscopy─A Tutorial",
+          "year": 2023,
+          "doi": "https://doi.org/10.1021/acsmeasuresciau.2c00070",
+          "citations": 3819
+        },
+        {
           "title": "Challenges in speeding up solid-state battery development",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41560-023-01208-9",
-          "citations": 1665
+          "citations": 2037
+        },
+        {
+          "title": "High‐Energy Lithium‐Ion Batteries: Recent Progress and a Promising Future in Applications",
+          "year": 2023,
+          "doi": "https://doi.org/10.1002/eem2.12450",
+          "citations": 1436
+        },
+        {
+          "title": "Physics-informed neural network for lithium-ion battery degradation stable modeling and prognosis",
+          "year": 2024,
+          "doi": "https://doi.org/10.1038/s41467-024-48779-z",
+          "citations": 1265
         },
         {
           "title": "Ultralow overpotential nitrate reduction to ammonia via a three-step relay mechanism",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41929-023-00951-2",
-          "citations": 995
-        },
-        {
-          "title": "Electrolyte design for Li-ion batteries under extreme operating conditions",
-          "year": 2023,
-          "doi": "https://doi.org/10.1038/s41586-022-05627-8",
-          "citations": 983
-        },
-        {
-          "title": "Ten concerns of Zn metal anode for rechargeable aqueous zinc batteries",
-          "year": 2023,
-          "doi": "https://doi.org/10.1016/j.joule.2023.05.004",
-          "citations": 906
-        },
-        {
-          "title": "Bifunctional Electrocatalysts for Overall and Hybrid Water Splitting",
-          "year": 2024,
-          "doi": "https://doi.org/10.1021/acs.chemrev.3c00332",
-          "citations": 855
+          "citations": 1198
         }
       ],
       "subtopics": [
         {
           "id": "T10018",
-          "name": "Advancements in Battery Materials",
-          "works": 193126,
-          "citations": 7018637
+          "name": "Lithium- and Sodium-Ion Battery Electrodes",
+          "works": 217724,
+          "citations": 6419875
         },
         {
           "id": "T10030",
           "name": "Electrocatalysts for Energy Conversion",
-          "works": 150230,
-          "citations": 6169979
+          "works": 192827,
+          "citations": 7107212
         },
         {
           "id": "T10281",
-          "name": "Advanced Battery Materials and Technologies",
-          "works": 78880,
-          "citations": 2414570
+          "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+          "works": 115303,
+          "citations": 3802853
         },
         {
           "id": "T11784",
           "name": "CO2 Reduction Techniques and Catalysts",
-          "works": 37395,
-          "citations": 1287163
+          "works": 31939,
+          "citations": 1265779
         }
       ]
     },
@@ -3551,235 +3545,235 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 11824
+          "works": 9708
         },
         {
           "year": 2012,
-          "works": 11575
+          "works": 9696
         },
         {
           "year": 2013,
-          "works": 11677
+          "works": 12539
         },
         {
           "year": 2014,
-          "works": 11647
+          "works": 12623
         },
         {
           "year": 2015,
-          "works": 11255
+          "works": 9451
         },
         {
           "year": 2016,
-          "works": 12456
+          "works": 10201
         },
         {
           "year": 2017,
-          "works": 10698
+          "works": 9046
         },
         {
           "year": 2018,
-          "works": 10804
+          "works": 9177
         },
         {
           "year": 2019,
-          "works": 10967
+          "works": 9087
         },
         {
           "year": 2020,
-          "works": 11400
+          "works": 8731
         },
         {
           "year": 2021,
-          "works": 10958
+          "works": 7846
         },
         {
           "year": 2022,
-          "works": 10252
+          "works": 7418
         },
         {
           "year": 2023,
-          "works": 10676
+          "works": 7197
         },
         {
           "year": 2024,
-          "works": 9418
+          "works": 8050
         },
         {
           "year": 2025,
-          "works": 9914
+          "works": 8603
         }
       ],
-      "works_total": 596442,
-      "growth_5y": 0.87,
-      "citations_total": 5078135,
+      "works_total": 518451,
+      "growth_5y": 0.99,
+      "citations_total": 2651696,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 1186
+          "works": 948
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 627
+          "works": 549
+        },
+        {
+          "id": "I1313323035",
+          "name": "Russian Academy of Sciences",
+          "country": "RU",
+          "works": 310
         },
         {
           "id": "I4210165038",
           "name": "University of Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.ucas.ac.cn",
-          "works": 345
-        },
-        {
-          "id": "I39804081",
-          "name": "Sorbonne Université",
-          "country": "FR",
-          "homepage": "https://www.sorbonne-universite.fr",
-          "works": 318
+          "works": 300
         },
         {
           "id": "I277688954",
           "name": "Université Paris-Saclay",
           "country": "FR",
           "homepage": "https://www.universite-paris-saclay.fr/",
-          "works": 297
-        },
-        {
-          "id": "I1313323035",
-          "name": "Russian Academy of Sciences",
-          "country": "RU",
-          "works": 290
+          "works": 267
         },
         {
           "id": "I148283060",
           "name": "Lawrence Berkeley National Laboratory",
           "country": "US",
           "homepage": "https://www.lbl.gov/",
-          "works": 283
-        },
-        {
-          "id": "I126520041",
-          "name": "University of Science and Technology of China",
-          "country": "CN",
-          "homepage": "https://ustc.edu.cn",
-          "works": 276
+          "works": 193
         },
         {
           "id": "I74801974",
           "name": "The University of Tokyo",
           "country": "JP",
           "homepage": "https://www.u-tokyo.ac.jp",
-          "works": 269
+          "works": 189
         },
         {
-          "id": "I95457486",
-          "name": "University of California, Berkeley",
-          "country": "US",
-          "homepage": "https://www.berkeley.edu",
-          "works": 263
+          "id": "I19880235",
+          "name": "Lomonosov Moscow State University",
+          "country": "RU",
+          "homepage": "https://msu.ru/en/",
+          "works": 188
+        },
+        {
+          "id": "I39804081",
+          "name": "Sorbonne Université",
+          "country": "FR",
+          "homepage": "https://www.sorbonne-universite.fr",
+          "works": 186
+        },
+        {
+          "id": "I126520041",
+          "name": "University of Science and Technology of China",
+          "country": "CN",
+          "homepage": "https://ustc.edu.cn",
+          "works": 182
         }
       ],
       "top_venues": [
         {
           "id": "S77047749",
           "name": "The Journal of Chemical Physics",
-          "works": 1727
-        },
-        {
-          "id": "S189701308",
-          "name": "Journal of Chemical Theory and Computation",
-          "works": 696
+          "works": 1411
         },
         {
           "id": "S181332294",
           "name": "Physical Chemistry Chemical Physics",
-          "works": 597
+          "works": 886
         },
         {
           "id": "S123480357",
           "name": "The Journal of Physical Chemistry Letters",
-          "works": 583
-        },
-        {
-          "id": "S185621672",
-          "name": "The Journal of Physical Chemistry B",
-          "works": 553
+          "works": 815
         },
         {
           "id": "S146709414",
           "name": "The Journal of Physical Chemistry A",
-          "works": 515
+          "works": 808
         },
         {
-          "id": "S164566984",
-          "name": "Physical Review A",
-          "works": 456
+          "id": "S185621672",
+          "name": "The Journal of Physical Chemistry B",
+          "works": 600
+        },
+        {
+          "id": "S189701308",
+          "name": "Journal of Chemical Theory and Computation",
+          "works": 531
         },
         {
           "id": "S189140625",
           "name": "Journal of Molecular Liquids",
-          "works": 307
+          "works": 377
         },
         {
           "id": "S111155417",
           "name": "Journal of the American Chemical Society",
-          "works": 290
+          "works": 337
         },
         {
-          "id": "S4210237713",
-          "name": "Physical review. B./Physical review. B",
-          "works": 271
+          "id": "S108911230",
+          "name": "Molecules",
+          "works": 256
+        },
+        {
+          "id": "S96873385",
+          "name": "Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy",
+          "works": 252
         }
       ],
       "top_papers": [
         {
-          "title": "Charge and Energy Transfer Dynamics in Molecular Systems",
-          "year": 2023,
-          "doi": "https://doi.org/10.1002/9783527696277",
-          "citations": 965
-        },
-        {
-          "title": "Simple, Efficient, and Universal Energy Decomposition Analysis Method Based on Dispersion-Corrected Density Functional Theory",
-          "year": 2023,
-          "doi": "https://doi.org/10.1021/acs.jpca.3c04374",
-          "citations": 531
-        },
-        {
-          "title": "The OpenMolcas Web : A Community-Driven Approach to Advancing Computational Chemistry",
+          "title": "The OpenMolcas Web: A Community-Driven Approach to Advancing Computational Chemistry",
           "year": 2023,
           "doi": "https://doi.org/10.1021/acs.jctc.3c00182",
-          "citations": 385
+          "citations": 462
         },
         {
-          "title": "Tailoring water structure with high-tetrahedral-entropy for antifreezing electrolytes and energy storage at −80 °C",
-          "year": 2023,
-          "doi": "https://doi.org/10.1038/s41467-023-36198-5",
-          "citations": 329
+          "title": "Chiral materials and mechanisms for circularly polarized light-emitting diodes",
+          "year": 2024,
+          "doi": "https://doi.org/10.1038/s41566-024-01408-z",
+          "citations": 382
         },
         {
-          "title": "Solutal Marangoni effect determines bubble dynamics during electrocatalytic hydrogen evolution",
+          "title": "Applications of Fourier Transform-Infrared spectroscopy in microbial cell biology and environmental microbiology: advances, challenges, and future perspectives",
           "year": 2023,
-          "doi": "https://doi.org/10.1038/s41557-023-01294-y",
-          "citations": 311
+          "doi": "https://doi.org/10.3389/fmicb.2023.1304081",
+          "citations": 364
+        },
+        {
+          "title": "Theoretical Advances in Polariton Chemistry and Molecular Cavity Quantum Electrodynamics",
+          "year": 2023,
+          "doi": "https://doi.org/10.1021/acs.chemrev.2c00855",
+          "citations": 361
+        },
+        {
+          "title": "Modification of ground-state chemical reactivity via light–matter coherence in infrared cavities",
+          "year": 2023,
+          "doi": "https://doi.org/10.1126/science.ade7147",
+          "citations": 309
         }
       ],
       "subtopics": [
         {
           "id": "T11177",
           "name": "Spectroscopy and Quantum Chemical Studies",
-          "works": 132108,
-          "citations": 3787980
+          "works": 82184,
+          "citations": 2062964
         },
         {
           "id": "T12748",
           "name": "Molecular spectroscopy and chirality",
-          "works": 100809,
-          "citations": 1290155
+          "works": 44080,
+          "citations": 588732
         }
       ]
     },
@@ -3788,230 +3782,230 @@
       "works_by_year": [
         {
           "year": 2011,
-          "works": 4169
+          "works": 3313
         },
         {
           "year": 2012,
-          "works": 4515
+          "works": 3440
         },
         {
           "year": 2013,
-          "works": 4829
+          "works": 3716
         },
         {
           "year": 2014,
-          "works": 5064
+          "works": 3998
         },
         {
           "year": 2015,
-          "works": 4990
+          "works": 3842
         },
         {
           "year": 2016,
-          "works": 5269
+          "works": 4145
         },
         {
           "year": 2017,
-          "works": 5484
+          "works": 4322
         },
         {
           "year": 2018,
-          "works": 6117
+          "works": 5131
         },
         {
           "year": 2019,
-          "works": 7381
+          "works": 6140
         },
         {
           "year": 2020,
-          "works": 8417
+          "works": 7058
         },
         {
           "year": 2021,
-          "works": 9823
+          "works": 8310
         },
         {
           "year": 2022,
-          "works": 10088
+          "works": 8470
         },
         {
           "year": 2023,
-          "works": 11876
+          "works": 10239
         },
         {
           "year": 2024,
-          "works": 12932
+          "works": 12896
         },
         {
           "year": 2025,
-          "works": 19626
+          "works": 19464
         }
       ],
-      "works_total": 208186,
-      "growth_5y": 2.33,
-      "citations_total": 1412124,
+      "works_total": 171207,
+      "growth_5y": 2.76,
+      "citations_total": 1877195,
       "top_institutions": [
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "country": "FR",
           "homepage": "https://www.cnrs.fr",
-          "works": 719
+          "works": 742
         },
         {
           "id": "I19820366",
           "name": "Chinese Academy of Sciences",
           "country": "CN",
           "homepage": "https://www.cas.cn",
-          "works": 514
-        },
-        {
-          "id": "I126520041",
-          "name": "University of Science and Technology of China",
-          "country": "CN",
-          "homepage": "https://ustc.edu.cn",
-          "works": 511
-        },
-        {
-          "id": "I99065089",
-          "name": "Tsinghua University",
-          "country": "CN",
-          "homepage": "https://www.tsinghua.edu.cn",
-          "works": 492
-        },
-        {
-          "id": "I62916508",
-          "name": "Technical University of Munich",
-          "country": "DE",
-          "homepage": "https://www.tum.de",
-          "works": 467
+          "works": 562
         },
         {
           "id": "I63966007",
           "name": "Massachusetts Institute of Technology",
           "country": "US",
           "homepage": "https://web.mit.edu",
-          "works": 466
+          "works": 526
         },
         {
-          "id": "I165932596",
-          "name": "National University of Singapore",
-          "country": "SG",
-          "homepage": "https://www.nus.edu.sg/",
-          "works": 392
+          "id": "I62916508",
+          "name": "Technical University of Munich",
+          "country": "DE",
+          "homepage": "https://www.tum.de",
+          "works": 507
+        },
+        {
+          "id": "I126520041",
+          "name": "University of Science and Technology of China",
+          "country": "CN",
+          "homepage": "https://ustc.edu.cn",
+          "works": 504
+        },
+        {
+          "id": "I99065089",
+          "name": "Tsinghua University",
+          "country": "CN",
+          "homepage": "https://www.tsinghua.edu.cn",
+          "works": 468
         },
         {
           "id": "I74801974",
           "name": "The University of Tokyo",
           "country": "JP",
           "homepage": "https://www.u-tokyo.ac.jp",
-          "works": 372
+          "works": 443
         },
         {
-          "id": "I40120149",
-          "name": "University of Oxford",
-          "country": "GB",
-          "homepage": "https://www.ox.ac.uk",
-          "works": 365
-        },
-        {
-          "id": "I40347166",
-          "name": "University of Chicago",
+          "id": "I95457486",
+          "name": "University of California, Berkeley",
           "country": "US",
-          "homepage": "https://www.uchicago.edu",
-          "works": 347
+          "homepage": "https://www.berkeley.edu",
+          "works": 432
+        },
+        {
+          "id": "I66946132",
+          "name": "University of Maryland, College Park",
+          "country": "US",
+          "homepage": "https://umd.edu",
+          "works": 413
+        },
+        {
+          "id": "I122411786",
+          "name": "California Institute of Technology",
+          "country": "US",
+          "homepage": "https://www.caltech.edu",
+          "works": 404
         }
       ],
       "top_venues": [
         {
           "id": "S164566984",
           "name": "Physical Review A",
-          "works": 1628
+          "works": 1619
         },
         {
           "id": "S92819544",
           "name": "Quantum Information Processing",
-          "works": 860
+          "works": 823
         },
         {
           "id": "S4210226432",
           "name": "Quantum",
-          "works": 735
+          "works": 797
         },
         {
           "id": "S4210240247",
           "name": "Physical Review Research",
-          "works": 611
+          "works": 705
         },
         {
           "id": "S24807848",
           "name": "Physical Review Letters",
-          "works": 584
+          "works": 573
         },
         {
           "id": "S4210195673",
           "name": "PRX Quantum",
-          "works": 391
+          "works": 450
         },
         {
           "id": "S2764453006",
           "name": "Physical Review Applied",
-          "works": 349
+          "works": 366
+        },
+        {
+          "id": "S4210177720",
+          "name": "Quantum Science and Technology",
+          "works": 365
         },
         {
           "id": "S196734849",
           "name": "Scientific Reports",
-          "works": 340
+          "works": 331
         },
         {
           "id": "S59012888",
           "name": "Physica Scripta",
-          "works": 315
-        },
-        {
-          "id": "S4210237713",
-          "name": "Physical review. B./Physical review. B",
           "works": 307
         }
       ],
       "top_papers": [
         {
+          "title": "Quantum computing with Qiskit",
+          "year": 2024,
+          "doi": "https://doi.org/10.48550/arxiv.2405.08810",
+          "citations": 2362
+        },
+        {
           "title": "Logical quantum processor based on reconfigurable atom arrays",
           "year": 2023,
           "doi": "https://doi.org/10.1038/s41586-023-06927-3",
-          "citations": 1095
-        },
-        {
-          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
-          "year": 2023,
-          "doi": "https://doi.org/10.1038/s41586-022-05434-1",
-          "citations": 1092
-        },
-        {
-          "title": "Evidence for the utility of quantum computing before fault tolerance",
-          "year": 2023,
-          "doi": "https://doi.org/10.1038/s41586-023-06096-3",
-          "citations": 1037
+          "citations": 2256
         },
         {
           "title": "Quantum error correction below the surface code threshold",
           "year": 2024,
           "doi": "https://doi.org/10.1038/s41586-024-08449-y",
-          "citations": 741
+          "citations": 2137
         },
         {
-          "title": "Engineering Non-Linear Decay Dynamics: Pulse-Level Control and Software-Defined Qubit Rescue on Superconducting Processors",
+          "title": "Evidence for the utility of quantum computing before fault tolerance",
+          "year": 2023,
+          "doi": "https://doi.org/10.1038/s41586-023-06096-3",
+          "citations": 1964
+        },
+        {
+          "title": "Software Update: The ORCA Program System—Version 6.0",
           "year": 2025,
-          "doi": "https://doi.org/10.5281/zenodo.18067974",
-          "citations": 737
+          "doi": "https://doi.org/10.1002/wcms.70019",
+          "citations": 1961
         }
       ],
       "subtopics": [
         {
           "id": "T10682",
           "name": "Quantum Computing Algorithms and Architecture",
-          "works": 122896,
-          "citations": 1412124
+          "works": 87291,
+          "citations": 1877195
         }
       ]
     }
